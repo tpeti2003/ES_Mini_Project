@@ -1,0 +1,226 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite ENTERPRISE license has been detected. Your current license is active and will expire on 10-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec  9 15:38:06 2026
+# Process ID         : 524568
+# Current directory  : /home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.runs/SPI_IMU_clk_divider_0_2_synth_1
+# Command line       : vivado -log SPI_IMU_clk_divider_0_2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source SPI_IMU_clk_divider_0_2.tcl
+# Log file           : /home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.runs/SPI_IMU_clk_divider_0_2_synth_1/SPI_IMU_clk_divider_0_2.vds
+# Journal file       : /home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.runs/SPI_IMU_clk_divider_0_2_synth_1/vivado.jou
+# Running On         : tpeti-Legion-5-15AHP11
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : AMD Ryzen 7 250 w/ Radeon 780M Graphics
+# CPU Frequency      : 4500.865 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 32372 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 40962 MB
+# Available Virtual  : 12078 MB
+#-----------------------------------------------------------
+source SPI_IMU_clk_divider_0_2.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/2026.1/data/ip'.
+Command: synth_design -top SPI_IMU_clk_divider_0_2 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 524776
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2409.785 ; gain = 516.977 ; free physical = 382 ; free virtual = 5292
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'SPI_IMU_clk_divider_0_2' [/home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.gen/sources_1/bd/SPI_IMU/ip/SPI_IMU_clk_divider_0_2/synth/SPI_IMU_clk_divider_0_2.vhd:64]
+INFO: [Synth 8-3491] module 'clk_divider' declared at '/home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.srcs/sources_1/imports/1st Assignment/clk_divider.vhd:35' bound to instance 'U0' of component 'clk_divider' [/home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.gen/sources_1/bd/SPI_IMU/ip/SPI_IMU_clk_divider_0_2/synth/SPI_IMU_clk_divider_0_2.vhd:92]
+INFO: [Synth 8-638] synthesizing module 'clk_divider' [/home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.srcs/sources_1/imports/1st Assignment/clk_divider.vhd:45]
+INFO: [Synth 8-256] done synthesizing module 'clk_divider' (0#1) [/home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.srcs/sources_1/imports/1st Assignment/clk_divider.vhd:45]
+INFO: [Synth 8-256] done synthesizing module 'SPI_IMU_clk_divider_0_2' (0#1) [/home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.gen/sources_1/bd/SPI_IMU/ip/SPI_IMU_clk_divider_0_2/synth/SPI_IMU_clk_divider_0_2.vhd:64]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2500.754 ; gain = 607.945 ; free physical = 405 ; free virtual = 4597
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2515.598 ; gain = 622.789 ; free physical = 394 ; free virtual = 4586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2515.598 ; gain = 622.789 ; free physical = 394 ; free virtual = 4586
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2515.598 ; gain = 0.000 ; free physical = 393 ; free virtual = 4586
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2579.367 ; gain = 0.000 ; free physical = 277 ; free virtual = 4368
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2579.402 ; gain = 0.000 ; free physical = 273 ; free virtual = 4365
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2579.402 ; gain = 686.594 ; free physical = 309 ; free virtual = 4352
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2587.371 ; gain = 694.562 ; free physical = 309 ; free virtual = 4351
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2587.371 ; gain = 694.562 ; free physical = 309 ; free virtual = 4350
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2587.371 ; gain = 694.562 ; free physical = 298 ; free virtual = 4343
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2587.371 ; gain = 694.562 ; free physical = 270 ; free virtual = 4330
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2587.371 ; gain = 694.562 ; free physical = 270 ; free virtual = 4330
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2587.371 ; gain = 694.562 ; free physical = 270 ; free virtual = 4330
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.184 ; gain = 865.375 ; free physical = 223 ; free virtual = 3698
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.184 ; gain = 865.375 ; free physical = 223 ; free virtual = 3698
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.184 ; gain = 865.375 ; free physical = 224 ; free virtual = 3699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.184 ; gain = 865.375 ; free physical = 228 ; free virtual = 3703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.184 ; gain = 865.375 ; free physical = 230 ; free virtual = 3704
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.184 ; gain = 865.375 ; free physical = 225 ; free virtual = 3698
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |     4|
+|2     |LUT1   |     1|
+|3     |LUT2   |     1|
+|4     |LUT4   |     2|
+|5     |LUT5   |     2|
+|6     |LUT6   |     2|
+|7     |FDCE   |    16|
+|8     |FDRE   |     1|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.184 ; gain = 865.375 ; free physical = 229 ; free virtual = 3698
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2758.184 ; gain = 801.570 ; free physical = 230 ; free virtual = 3685
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2758.191 ; gain = 865.375 ; free physical = 231 ; free virtual = 3686
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2770.090 ; gain = 0.000 ; free physical = 260 ; free virtual = 3672
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2865.684 ; gain = 0.000 ; free physical = 564 ; free virtual = 3943
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 47110506
+INFO: [Common 17-83] Releasing license: Synthesis
+24 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:20 . Memory (MB): peak = 2868.652 ; gain = 1162.422 ; free physical = 540 ; free virtual = 3919
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1681.722; main = 1681.722; forked = 184.109
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3619.273; main = 2868.656; forked = 1039.902
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2892.664 ; gain = 0.000 ; free physical = 536 ; free virtual = 3915
+INFO: [Common 17-1381] The checkpoint '/home/tpeti/V_ES_Mini_Project/PL_IMU_record/PL_IMU_record.runs/SPI_IMU_clk_divider_0_2_synth_1/SPI_IMU_clk_divider_0_2.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file SPI_IMU_clk_divider_0_2_utilization_synth.rpt -pb SPI_IMU_clk_divider_0_2_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 15:38:34 2026...

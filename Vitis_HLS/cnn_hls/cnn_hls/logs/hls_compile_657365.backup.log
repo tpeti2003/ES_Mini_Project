@@ -1,0 +1,25 @@
+  **** HLS Build v2026.1 6493734
+INFO: [HLS 200-2005] Using work_dir /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls 
+INFO: [HLS 200-2176] Writing Vitis IDE component file /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component '/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls'.
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=cnn_accel.cpp' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file '/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_accel.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=shape_accel.h' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file '/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/shape_accel.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=/home/tpeti/V_ES_Mini_Project/cnn_weights.h' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file '/home/tpeti/V_ES_Mini_Project/cnn_weights.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=shape_accel' from hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1465] Applying config ini 'clock=11ns' from hls_config.cfg(6)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 11ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(4)
+INFO: [HLS 200-2176] Writing Vitis IDE component file /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 0.42 seconds. Elapsed time: 1.77 seconds; current allocated memory: 253.691 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'cnn_accel.cpp' ... 
+ERROR: [HLS 207-974] 'cnn_weights.h' file not found (cnn_accel.cpp:2:10)
+ERROR: compilation failed: {cnn_accel.cpp:2:10: fatal error: 'cnn_weights.h' file not found} {#include "cnn_weights.h"
+         ^~~~~~~~~~~~~~~} {1 error generated.}
+INFO: [HLS 200-112] Total CPU user time: 1.08 seconds. Total CPU system time: 0.5 seconds. Total elapsed time: 2.19 seconds; peak allocated memory: 254.816 MB.

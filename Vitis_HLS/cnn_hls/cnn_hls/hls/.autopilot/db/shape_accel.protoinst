@@ -1,0 +1,69 @@
+{
+	"version": "1.0",
+	"modules": {
+		"shape_accel": {
+			"proto_instances": {
+				"/AESL_inst_shape_accel_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst_n"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_shape_accel_Pipeline_VITIS_LOOP_17_1_fu_537/grp_shape_accel_Pipeline_VITIS_LOOP_17_1_fu_537_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_shape_accel_Pipeline_VITIS_LOOP_26_3_VITIS_LOOP_27_4_fu_603/grp_shape_accel_Pipeline_VITIS_LOOP_26_3_VITIS_LOOP_27_4_fu_603_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_shape_accel_Pipeline_VITIS_LOOP_48_7_VITIS_LOOP_49_8_fu_670/grp_shape_accel_Pipeline_VITIS_LOOP_48_7_VITIS_LOOP_49_8_fu_670_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_shape_accel_Pipeline_VITIS_LOOP_59_9_VITIS_LOOP_61_10_fu_723/grp_shape_accel_Pipeline_VITIS_LOOP_59_9_VITIS_LOOP_61_10_fu_723_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_shape_accel_Pipeline_VITIS_LOOP_86_14_fu_826/grp_shape_accel_Pipeline_VITIS_LOOP_86_14_fu_826_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				}
+			}
+		}
+	}
+}

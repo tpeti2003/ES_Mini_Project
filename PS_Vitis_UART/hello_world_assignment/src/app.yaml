@@ -1,0 +1,4 @@
+domain_path: /home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/export/SPI_IMU/sw/standalone_ps7_cortexa9_0
+app_src_dir: /tools/2026.1/Vitis/data/embeddedsw/lib/sw_apps/hello_world
+template: hello_world
+lang: c

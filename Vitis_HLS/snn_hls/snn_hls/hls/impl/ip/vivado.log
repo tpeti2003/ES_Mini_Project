@@ -1,0 +1,61 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 11-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 15 16:16:14 2026
+# Process ID         : 661731
+# Current directory  : /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip
+# Command line       : vivado -notrace -mode batch -source run_ippack.tcl
+# Log file           : /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/vivado.log
+# Journal file       : /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/vivado.jou
+# Running On         : tpeti-Legion-5-15AHP11
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : AMD Ryzen 7 250 w/ Radeon 780M Graphics
+# CPU Frequency      : 4839.623 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 32372 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 40962 MB
+# Available Virtual  : 15772 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/hls_data.json outdir=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip srcdir=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls ippack_options_dict= ippack_options_dict=
+INFO: Copied 1 ipmisc file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/misc
+INFO: Copied 97 verilog file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/hdl/verilog
+INFO: Copied 61 vhdl file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/drivers
+Generating 2 subcores in /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/subcore_prj:
+impl/misc/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+impl/misc/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.tcl
+INFO: Using COE_DIR=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/hdl/verilog
+INFO: Generating shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip via file impl/misc/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/2026.1/data/ip'.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: Done generating shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip via file impl/misc/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+INFO: Generating shape_accel_sitofp_32ns_32_6_no_dsp_1_ip via file impl/misc/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.tcl
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'shape_accel_sitofp_32ns_32_6_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'shape_accel_sitofp_32ns_32_6_no_dsp_1_ip'...
+INFO: Done generating shape_accel_sitofp_32ns_32_6_no_dsp_1_ip via file impl/misc/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.tcl
+INFO: Found 1 unique subcore IP: xilinx.com:ip:floating_point:7.1
+INFO: Copied 2 subcore files: /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/hdl/ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.xci /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/hdl/ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.xci
+INFO: Import ports from HDL: /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/hdl/vhdl/shape_accel.vhd (shape_accel)
+INFO: Add axi4lite interface s_axi_CTRL
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/2026.1/data/ip'.
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/component.xml
+INFO: Created IP archive /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/xilinx_com_hls_snn_shape_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 16:16:21 2026...

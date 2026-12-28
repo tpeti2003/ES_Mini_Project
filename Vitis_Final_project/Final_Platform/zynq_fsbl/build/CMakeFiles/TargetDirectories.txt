@@ -1,0 +1,4 @@
+/home/tpeti/V_ES_Mini_Project/Vitis_Final_project/Final_Platform/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+/home/tpeti/V_ES_Mini_Project/Vitis_Final_project/Final_Platform/zynq_fsbl/build/CMakeFiles/print_build_info.dir
+/home/tpeti/V_ES_Mini_Project/Vitis_Final_project/Final_Platform/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+/home/tpeti/V_ES_Mini_Project/Vitis_Final_project/Final_Platform/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

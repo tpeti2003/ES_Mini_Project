@@ -1,0 +1,10 @@
+<pragmas>
+<pragma file="snn_accel.cpp" line="27" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="snn_accel.cpp" line="42" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="snn_accel.cpp" line="57" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="snn_accel.cpp" line="71" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="snn_accel.cpp" line="9" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="snn_accel.cpp" line="10" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="imu_in" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="snn_accel.cpp" line="11" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="scores" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="snn_accel.cpp" line="12" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="pred_class" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+</pragmas>

@@ -1,0 +1,23 @@
+{
+  "0": {
+    "basicblocks": 192,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 71,
+    "file": "snn_accel.cpp",
+    "fileloc": 4,
+    "instructions": 1076,
+    "loads": {
+      "G": 71,
+      "L": 75,
+      "T": 5
+    },
+    "memory_accesses": 167,
+    "name": "shape_accel",
+    "stores": {
+      "L": 15,
+      "T": 2
+    },
+    "total_instructions": 1076
+  }
+}

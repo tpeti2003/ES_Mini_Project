@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/zynq_fsbl/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

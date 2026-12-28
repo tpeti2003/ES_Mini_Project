@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 15 16:16:14 2026
+# Process ID         : 661731
+# Current directory  : /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip
+# Command line       : vivado -notrace -mode batch -source run_ippack.tcl
+# Log file           : /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/vivado.log
+# Journal file       : /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/impl/ip/vivado.jou
+# Running On         : tpeti-Legion-5-15AHP11
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : AMD Ryzen 7 250 w/ Radeon 780M Graphics
+# CPU Frequency      : 4839.623 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 32372 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 40962 MB
+# Available Virtual  : 15772 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace

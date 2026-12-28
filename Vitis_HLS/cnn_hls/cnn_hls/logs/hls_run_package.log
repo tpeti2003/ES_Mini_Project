@@ -1,0 +1,72 @@
+  **** HLS Build v2026.1 6493734
+INFO: [HLS 200-2005] Using work_dir /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls 
+INFO: [HLS 200-2176] Writing Vitis IDE component file /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component '/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls'.
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=cnn_accel.cpp' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file '/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_accel.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=shape_accel.h' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file '/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/shape_accel.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file_cflags=cnn_accel.cpp,-I/home/tpeti/V_ES_Mini_Project' from hls_config.cfg(11)
+INFO: [HLS 200-1465] Applying config ini 'syn.cflags=-I/home/tpeti/V_ES_Mini_Project' from hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'syn.top=shape_accel' from hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=11ns' from hls_config.cfg(6)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 11ns.
+INFO: [HLS 200-1465] Applying config ini 'package.ip.display_name=cnn_package' from hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'package.ip.name=cnn_shape' from hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'package.output.file=cnn_shape_accel' from hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(4)
+INFO: [HLS 200-2176] Writing Vitis IDE component file /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/vitis-comp.json
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 11-sep-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Tue Dec 15 16:14:22 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/hls_data.json outdir=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip srcdir=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls ippack_options_dict= ippack_options_dict=
+INFO: Copied 1 ipmisc file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/misc
+INFO: Copied 139 verilog file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/hdl/verilog
+INFO: Copied 96 vhdl file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/drivers
+Generating 2 subcores in /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/subcore_prj:
+impl/misc/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+impl/misc/shape_accel_sitofp_32s_32_6_no_dsp_1_ip.tcl
+INFO: Using COE_DIR=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/hdl/verilog
+INFO: Generating shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip via file impl/misc/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/2026.1/data/ip'.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: Done generating shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip via file impl/misc/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+INFO: Generating shape_accel_sitofp_32s_32_6_no_dsp_1_ip via file impl/misc/shape_accel_sitofp_32s_32_6_no_dsp_1_ip.tcl
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'shape_accel_sitofp_32s_32_6_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'shape_accel_sitofp_32s_32_6_no_dsp_1_ip'...
+INFO: Done generating shape_accel_sitofp_32s_32_6_no_dsp_1_ip via file impl/misc/shape_accel_sitofp_32s_32_6_no_dsp_1_ip.tcl
+INFO: Found 1 unique subcore IP: xilinx.com:ip:floating_point:7.1
+INFO: Copied 2 subcore files: /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/hdl/ip/shape_accel_sitofp_32s_32_6_no_dsp_1_ip/shape_accel_sitofp_32s_32_6_no_dsp_1_ip.xci /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/hdl/ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.xci
+INFO: Import ports from HDL: /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/hdl/vhdl/shape_accel.vhd (shape_accel)
+INFO: Add axi4lite interface s_axi_CTRL
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/2026.1/data/ip'.
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/component.xml
+INFO: Created IP archive /home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_hls/hls/impl/ip/xilinx_com_hls_cnn_shape_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 16:14:29 2026...
+INFO: [HLS 200-802] Generated output file cnn_shape_accel.zip
+INFO: [HLS 200-112] Total CPU user time: 15.94 seconds. Total CPU system time: 1.36 seconds. Total elapsed time: 10.66 seconds; peak allocated memory: 319.832 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 14s

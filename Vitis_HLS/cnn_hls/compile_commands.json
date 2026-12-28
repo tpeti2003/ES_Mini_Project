@@ -1,0 +1,17 @@
+[
+  {
+    "directory": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls",
+    "arguments": [
+      "/tools/2026.1/Vitis/lnx64/tools/clang-16/bin/clang++",
+      "--gcc-toolchain=/tools/2026.1/Vitis/tps/lnx64/gcc-8.3.0",
+      "-fhls",
+      "-hls-syn-headers-dir=/tools/2026.1/Vitis/common/technology/autopilot",
+      "-fhlstoplevel=shape_accel",
+      "-I/home/tpeti/V_ES_Mini_Project",
+      "-I/home/tpeti/V_ES_Mini_Project",
+      "-c",
+      "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_accel.cpp"
+    ],
+    "file": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/cnn_hls/cnn_accel.cpp"
+  }
+]

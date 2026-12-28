@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Dec 15 16:22:53 2026
+| Host         : tpeti-Legion-5-15AHP11 running 64-bit Ubuntu 26.04.1 LTS
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'rm_snn_snn_shape_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of rm_snn_snn_shape_0_0 (xilinx.com:hls:snn_shape:1.0) from (Rev. 2114880865) to (Rev. 2114918296)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Dec 15 16:22:52 2026
+| Host         : tpeti-Legion-5-15AHP11 running 64-bit Ubuntu 26.04.1 LTS
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'rm_cnn_cnn_shape_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of rm_cnn_cnn_shape_0_0 (xilinx.com:hls:cnn_shape:1.0) from (Rev. 2114880864) to (Rev. 2114918294)
+

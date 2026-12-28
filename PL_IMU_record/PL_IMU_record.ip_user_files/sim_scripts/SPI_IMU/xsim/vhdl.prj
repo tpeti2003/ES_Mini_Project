@@ -1,0 +1,15 @@
+vhdl xil_defaultlib  \
+"../../../bd/SPI_IMU/ip/SPI_IMU_Addr_Counter_0_0/sim/SPI_IMU_Addr_Counter_0_0.vhd" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_Addr_ctrl_0_1/sim/SPI_IMU_Addr_ctrl_0_1.vhd" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_processing_system7_0_0/SPI_IMU_processing_system7_0_0_sim_netlist.vhdl" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_axi_bram_ctrl_0_0/sim/SPI_IMU_axi_bram_ctrl_0_0.vhd" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_blk_mem_gen_0_0/SPI_IMU_blk_mem_gen_0_0_sim_netlist.vhdl" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_axi_smc_2/SPI_IMU_axi_smc_2_sim_netlist.vhdl" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_rst_ps7_0_100M_2/sim/SPI_IMU_rst_ps7_0_100M_2.vhd" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_CTRL_0_1/sim/SPI_IMU_CTRL_0_1.vhd" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_clk_divider_0_2/sim/SPI_IMU_clk_divider_0_2.vhd" \
+"../../../bd/SPI_IMU/ip/SPI_IMU_BRAM_Writer_0_1/sim/SPI_IMU_BRAM_Writer_0_1.vhd" \
+"../../../bd/SPI_IMU/sim/SPI_IMU.vhd" \
+
+# Do not sort compile order
+nosort

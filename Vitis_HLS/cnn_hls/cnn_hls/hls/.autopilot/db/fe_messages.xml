@@ -1,0 +1,176 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="directive:1:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=shape_accel" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:9:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:10:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=imu_in bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:11:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=scores bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:12:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=pred_class bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:16:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=in_buf complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:18:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:28:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:50:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:62:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="cnn_accel.cpp:87:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="cnn_accel.cpp:65:31" msg_body="Loop 'VITIS_LOOP_65_11' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_65_11"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="cnn_accel.cpp:66:35" msg_body="Loop 'VITIS_LOOP_66_12' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_66_12"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="cnn_accel.cpp:31:30" msg_body="Loop 'VITIS_LOOP_31_5' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_31_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="cnn_accel.cpp:32:34" msg_body="Loop 'VITIS_LOOP_32_6' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_32_6"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="cnn_accel.cpp:19:26" msg_body="Loop 'VITIS_LOOP_19_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_19_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="cnn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_65_11' (cnn_accel.cpp:65:31) in function 'shape_accel' completely with a factor of 16">
+        <args Factor="16" LoopLoc="cnn_accel.cpp:65:31" LoopName="VITIS_LOOP_65_11"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="cnn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_66_12' (cnn_accel.cpp:66:35) in function 'shape_accel' completely with a factor of 3">
+        <args Factor="3" LoopLoc="cnn_accel.cpp:66:35" LoopName="VITIS_LOOP_66_12"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="cnn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_31_5' (cnn_accel.cpp:31:30) in function 'shape_accel' completely with a factor of 6">
+        <args Factor="6" LoopLoc="cnn_accel.cpp:31:30" LoopName="VITIS_LOOP_31_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="cnn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_32_6' (cnn_accel.cpp:32:34) in function 'shape_accel' completely with a factor of 5">
+        <args Factor="5" LoopLoc="cnn_accel.cpp:32:34" LoopName="VITIS_LOOP_32_6"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="cnn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_19_2' (cnn_accel.cpp:19:26) in function 'shape_accel' completely with a factor of 6">
+        <args Factor="6" LoopLoc="cnn_accel.cpp:19:26" LoopName="VITIS_LOOP_19_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="Applying array_partition to 'in_buf': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="in_buf"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="cnn_accel.cpp:16:1" msg_body="array_partition dim=1 type=complete variable=in_buf false shape_accel cnn_accel.cpp:16:1 in_buf cnn_accel.cpp:15:12">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="false" PragmaOptions="dim=1 type=complete variable=in_buf" PragmaSrcLoc="cnn_accel.cpp:16:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 16 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_weights.h:5:0" msg_body="array_partition dim=1 type=cyclic factor=15 variable=CNN_C1_W 1 shape_accel cnn_weights.h:5:0 cnn_accel.cpp:28:1CNN_C1_W">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=15 variable=CNN_C1_W" PragmaSrcLoc="cnn_accel.cpp:28:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 28 Column 1" PragmaType="array_partition" VarLoc="cnn_weights.h:5:0" VarName="CNN_C1_W"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:28:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=15 dim=1' for array 'CNN_C1_W' due to pipeline pragma">
+        <args Dim="1" Factor="15" Mode="cyclic" Name="CNN_C1_W" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_weights.h:13:0" msg_body="array_partition dim=1 type=cyclic factor=24 variable=CNN_C2_W 1 shape_accel cnn_weights.h:13:0 cnn_accel.cpp:62:1CNN_C2_W">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=24 variable=CNN_C2_W" PragmaSrcLoc="cnn_accel.cpp:62:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 62 Column 1" PragmaType="array_partition" VarLoc="cnn_weights.h:13:0" VarName="CNN_C2_W"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:62:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=24 dim=1' for array 'CNN_C2_W' due to pipeline pragma">
+        <args Dim="1" Factor="24" Mode="cyclic" Name="CNN_C2_W" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="array_partition dim=1 type=cyclic factor=5 variable=in_buf_0 1 shape_accel cnn_accel.cpp:15:12 cnn_accel.cpp:28:1in_buf_0">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=5 variable=in_buf_0" PragmaSrcLoc="cnn_accel.cpp:28:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 28 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_0"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:28:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=5 dim=1' for array 'in_buf_0' due to pipeline pragma">
+        <args Dim="1" Factor="5" Mode="cyclic" Name="in_buf_0" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="array_partition dim=1 type=cyclic factor=5 variable=in_buf_1 1 shape_accel cnn_accel.cpp:15:12 cnn_accel.cpp:28:1in_buf_1">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=5 variable=in_buf_1" PragmaSrcLoc="cnn_accel.cpp:28:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 28 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_1"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:28:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=5 dim=1' for array 'in_buf_1' due to pipeline pragma">
+        <args Dim="1" Factor="5" Mode="cyclic" Name="in_buf_1" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="array_partition dim=1 type=cyclic factor=5 variable=in_buf_2 1 shape_accel cnn_accel.cpp:15:12 cnn_accel.cpp:28:1in_buf_2">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=5 variable=in_buf_2" PragmaSrcLoc="cnn_accel.cpp:28:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 28 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_2"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:28:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=5 dim=1' for array 'in_buf_2' due to pipeline pragma">
+        <args Dim="1" Factor="5" Mode="cyclic" Name="in_buf_2" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="array_partition dim=1 type=cyclic factor=5 variable=in_buf_3 1 shape_accel cnn_accel.cpp:15:12 cnn_accel.cpp:28:1in_buf_3">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=5 variable=in_buf_3" PragmaSrcLoc="cnn_accel.cpp:28:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 28 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_3"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:28:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=5 dim=1' for array 'in_buf_3' due to pipeline pragma">
+        <args Dim="1" Factor="5" Mode="cyclic" Name="in_buf_3" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="array_partition dim=1 type=cyclic factor=5 variable=in_buf_4 1 shape_accel cnn_accel.cpp:15:12 cnn_accel.cpp:28:1in_buf_4">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=5 variable=in_buf_4" PragmaSrcLoc="cnn_accel.cpp:28:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 28 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_4"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:28:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=5 dim=1' for array 'in_buf_4' due to pipeline pragma">
+        <args Dim="1" Factor="5" Mode="cyclic" Name="in_buf_4" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="array_partition dim=1 type=cyclic factor=5 variable=in_buf_5 1 shape_accel cnn_accel.cpp:15:12 cnn_accel.cpp:28:1in_buf_5">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=5 variable=in_buf_5" PragmaSrcLoc="cnn_accel.cpp:28:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 28 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_5"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:28:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=5 dim=1' for array 'in_buf_5' due to pipeline pragma">
+        <args Dim="1" Factor="5" Mode="cyclic" Name="in_buf_5" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:47:12" msg_body="array_partition dim=1 type=complete  variable=p1_out 1 shape_accel cnn_accel.cpp:47:12 cnn_accel.cpp:62:1p1_out">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=p1_out" PragmaSrcLoc="cnn_accel.cpp:62:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 62 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:47:12" VarName="p1_out"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:62:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'p1_out' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="p1_out" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="cnn_accel.cpp:47:12" msg_body="array_partition dim=2 type=cyclic factor=3 variable=p1_out 1 shape_accel cnn_accel.cpp:47:12 cnn_accel.cpp:62:1p1_out">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=2 type=cyclic factor=3 variable=p1_out" PragmaSrcLoc="cnn_accel.cpp:62:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 62 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:47:12" VarName="p1_out"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="cnn_accel.cpp:62:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=3 dim=2' for array 'p1_out' due to pipeline pragma">
+        <args Dim="2" Factor="3" Mode="cyclic" Name="p1_out" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_weights.h:13:0" msg_body="Applying array_partition to '_ZL8CNN_C2_W': Cyclic partitioning with factor 24 on dimension 1.">
+        <args Dim="1" Factor="24" Mode="Cyclic" UOName="_ZL8CNN_C2_W"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_weights.h:5:0" msg_body="Applying array_partition to '_ZL8CNN_C1_W': Cyclic partitioning with factor 15 on dimension 1.">
+        <args Dim="1" Factor="15" Mode="Cyclic" UOName="_ZL8CNN_C1_W"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="Applying array_partition to 'in_buf_0': Cyclic partitioning with factor 5 on dimension 1.">
+        <args Dim="1" Factor="5" Mode="Cyclic" UOName="in_buf_0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="cnn_accel.cpp:16:1" msg_body="array_partition dim=0 type=cyclic factor=5 variable=in_buf_0 true shape_accel cnn_accel.cpp:16:1 in_buf_0 cnn_accel.cpp:15:12">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=cyclic factor=5 variable=in_buf_0" PragmaSrcLoc="cnn_accel.cpp:16:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 16 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="Applying array_partition to 'in_buf_1': Cyclic partitioning with factor 5 on dimension 1.">
+        <args Dim="1" Factor="5" Mode="Cyclic" UOName="in_buf_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="cnn_accel.cpp:16:1" msg_body="array_partition dim=0 type=cyclic factor=5 variable=in_buf_1 true shape_accel cnn_accel.cpp:16:1 in_buf_1 cnn_accel.cpp:15:12">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=cyclic factor=5 variable=in_buf_1" PragmaSrcLoc="cnn_accel.cpp:16:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 16 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="Applying array_partition to 'in_buf_2': Cyclic partitioning with factor 5 on dimension 1.">
+        <args Dim="1" Factor="5" Mode="Cyclic" UOName="in_buf_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="cnn_accel.cpp:16:1" msg_body="array_partition dim=0 type=cyclic factor=5 variable=in_buf_2 true shape_accel cnn_accel.cpp:16:1 in_buf_2 cnn_accel.cpp:15:12">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=cyclic factor=5 variable=in_buf_2" PragmaSrcLoc="cnn_accel.cpp:16:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 16 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="Applying array_partition to 'in_buf_3': Cyclic partitioning with factor 5 on dimension 1.">
+        <args Dim="1" Factor="5" Mode="Cyclic" UOName="in_buf_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="cnn_accel.cpp:16:1" msg_body="array_partition dim=0 type=cyclic factor=5 variable=in_buf_3 true shape_accel cnn_accel.cpp:16:1 in_buf_3 cnn_accel.cpp:15:12">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=cyclic factor=5 variable=in_buf_3" PragmaSrcLoc="cnn_accel.cpp:16:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 16 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="Applying array_partition to 'in_buf_4': Cyclic partitioning with factor 5 on dimension 1.">
+        <args Dim="1" Factor="5" Mode="Cyclic" UOName="in_buf_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="cnn_accel.cpp:16:1" msg_body="array_partition dim=0 type=cyclic factor=5 variable=in_buf_4 true shape_accel cnn_accel.cpp:16:1 in_buf_4 cnn_accel.cpp:15:12">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=cyclic factor=5 variable=in_buf_4" PragmaSrcLoc="cnn_accel.cpp:16:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 16 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:15:12" msg_body="Applying array_partition to 'in_buf_5': Cyclic partitioning with factor 5 on dimension 1.">
+        <args Dim="1" Factor="5" Mode="Cyclic" UOName="in_buf_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="cnn_accel.cpp:16:1" msg_body="array_partition dim=0 type=cyclic factor=5 variable=in_buf_5 true shape_accel cnn_accel.cpp:16:1 in_buf_5 cnn_accel.cpp:15:12">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=cyclic factor=5 variable=in_buf_5" PragmaSrcLoc="cnn_accel.cpp:16:1" PragmaSrcLoc-DebugLoc="File cnn_accel.cpp Line 16 Column 1" PragmaType="array_partition" VarLoc="cnn_accel.cpp:15:12" VarName="in_buf_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="cnn_accel.cpp:47:12" msg_body="Applying array_partition to 'p1_out': Complete partitioning on dimension 1. Cyclic partitioning with factor 3 on dimension 2.">
+        <args Dim="islist 1 2" Factor="3" Mode="islist Complete Cyclic" UOName="p1_out"/>
+    </msg>
+</xilinx:hls_fe_msgs>

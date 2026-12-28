@@ -1,0 +1,3 @@
+relativeroot=/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls
+original_argv=--mode hls --package --config /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/hls_config.cfg --work_dir snn_hls 
+

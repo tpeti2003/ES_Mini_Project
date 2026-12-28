@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root MajorVersion="0" MinorVersion="43">
+  <CompositeFile CompositeFileTopName="SPI_IMU" CanBeSetAsTop="false" CanDisplayChildGraph="true">
+    <Description>Composite Fileset</Description>
+    <Generation Name="SYNTHESIS" State="GENERATED" Timestamp="1797348252"/>
+    <Generation Name="SIMULATION" State="GENERATED" Timestamp="1797348252"/>
+    <Generation Name="IMPLEMENTATION" State="GENERATED" Timestamp="1797348252"/>
+    <Generation Name="HW_HANDOFF" State="GENERATED" Timestamp="1797348252"/>
+    <Generation Name="INSTANTIATION_TEMPLATE" State="GENERATED" Timestamp="1797348252"/>
+    <FileCollection Name="SOURCES" Type="SOURCES">
+      <File Name="SPI_IMU.vho" Type="VhdlTemplate">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="SPI_IMU.veo" Type="VTemplate">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="SPI_IMU_sv.sveo" Type="SystemVerilogTemplate">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="synth/SPI_IMU.vhd" Type="VHDL">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="SYNTHESIS"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="sim/SPI_IMU.vhd" Type="VHDL">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="SIMULATION"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="SPI_IMU.bmm" Type="BMM">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="IMPLEMENTATION"/>
+        <UsedIn Val="SIMULATION"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="SPI_IMU_ooc.xdc" Type="XDC">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="SYNTHESIS"/>
+        <UsedIn Val="IMPLEMENTATION"/>
+        <UsedIn Val="OUT_OF_CONTEXT"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="hw_handoff/SPI_IMU.hwh" Type="HwHandoff">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="HW_HANDOFF"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="SPI_IMU.bda">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="HW_HANDOFF"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="synth/SPI_IMU.hwdef">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="HW_HANDOFF"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="sim/SPI_IMU.protoinst">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <UsedIn Val="SIMULATION"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+    </FileCollection>
+    <BlockContainerCollection>
+      <BlockContainer InstPath="/rm_cnn_0" IsPR="true" State="Generated">
+        <ActiveVariantSynth FileName="bd/rm_cnn_inst_0/rm_cnn_inst_0.bd"/>
+        <ActiveVariantSim FileName="bd/rm_cnn_inst_0/rm_cnn_inst_0.bd"/>
+        <VariantsCollection>
+          <BDFile BDFilePath="bd/rm_cnn_inst_0/rm_cnn_inst_0.bd" BDFileset="rm_cnn_inst_0" BDSourceFile="../../../../project_1.srcs/sources_1/bd/rm_cnn/rm_cnn.bd" BDSourceFileset="sources_1" BDVariantType="ALL"/>
+          <BDFile BDFilePath="bd/rm_snn_inst_0/rm_snn_inst_0.bd" BDFileset="rm_snn_inst_0" BDSourceFile="../../../../project_1.srcs/sources_1/bd/rm_snn/rm_snn.bd" BDSourceFileset="sources_1" BDVariantType="ALL"/>
+        </VariantsCollection>
+      </BlockContainer>
+    </BlockContainerCollection>
+    <ReferenceCollection>
+      <ModuleReference TargetName="rm_cnn" Type="Block Design" SubInstancePath="SPI_IMU_rm_cnn_0">
+        <TopFile Name="../../../../project_1.srcs/sources_1/bd/rm_cnn/rm_cnn.bd"/>
+        <FileCollection>
+          <File Name="../../../../project_1.srcs/sources_1/bd/rm_cnn/rm_cnn.bd"/>
+        </FileCollection>
+      </ModuleReference>
+      <ModuleReference TargetName="rm_snn" Type="Block Design" SubInstancePath="SPI_IMU_rm_snn_0">
+        <TopFile Name="../../../../project_1.srcs/sources_1/bd/rm_snn/rm_snn.bd"/>
+        <FileCollection>
+          <File Name="../../../../project_1.srcs/sources_1/bd/rm_snn/rm_snn.bd"/>
+        </FileCollection>
+      </ModuleReference>
+    </ReferenceCollection>
+  </CompositeFile>
+</Root>

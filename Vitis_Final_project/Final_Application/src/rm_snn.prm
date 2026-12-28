@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        BIN
+Interface          SMAPX32
+Size               4M
+Start Address      0x00000000
+End Address        0x003FFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x002D45DB    Dec 15 16:30:31 2026    /home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/child_0_impl_1/SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial.bit

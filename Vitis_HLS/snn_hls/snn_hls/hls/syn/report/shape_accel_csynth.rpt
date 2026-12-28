@@ -1,0 +1,313 @@
+
+
+================================================================
+== Vitis HLS Report for 'shape_accel'
+================================================================
+* Date:           Tue Dec 15 16:11:11 2026
+
+* Version:        2026.1 (Build 6493734 on Jun 16 2026)
+* Project:        snn_hls
+* Solution:       hls
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  11.00 ns|  7.841 ns|     2.97 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  | Pipeline|
+    |   min   |   max   |    min    |    max    |  min |  max |   Type  |
+    +---------+---------+-----------+-----------+------+------+---------+
+    |     4196|     4196|  46.156 us|  46.156 us|  4197|  4197|       no|
+    +---------+---------+-----------+-----------+------+------+---------+
+
+    + Detail: 
+        * Instance: 
+        +--------------------------------------------------+---------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+        |                                                  |                                       |  Latency (cycles) |   Latency (absolute)  |  Interval |      Pipeline     |
+        |                     Instance                     |                 Module                |   min   |   max   |    min    |    max    | min | max |        Type       |
+        +--------------------------------------------------+---------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+        |grp_shape_accel_Pipeline_1_fu_754                 |shape_accel_Pipeline_1                 |       34|       34|   0.374 us|   0.374 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_2_fu_760                 |shape_accel_Pipeline_2                 |       26|       26|   0.286 us|   0.286 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_3_fu_766                 |shape_accel_Pipeline_3                 |        7|        7|  77.000 ns|  77.000 ns|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_4_fu_772                 |shape_accel_Pipeline_4                 |        8|        8|  88.000 ns|  88.000 ns|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_5_fu_778                 |shape_accel_Pipeline_5                 |       14|       14|   0.154 us|   0.154 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_7_fu_783                 |shape_accel_Pipeline_7                 |       34|       34|   0.374 us|   0.374 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_9_fu_788                 |shape_accel_Pipeline_9                 |       26|       26|   0.286 us|   0.286 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793  |shape_accel_Pipeline_VITIS_LOOP_82_10  |       18|       18|   0.198 us|   0.198 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_VITIS_LOOP_26_2_fu_801   |shape_accel_Pipeline_VITIS_LOOP_26_2   |       35|       35|   0.385 us|   0.385 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_VITIS_LOOP_41_4_fu_810   |shape_accel_Pipeline_VITIS_LOOP_41_4   |       40|       40|   0.440 us|   0.440 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_VITIS_LOOP_56_6_fu_844   |shape_accel_Pipeline_VITIS_LOOP_56_6   |       40|       40|   0.440 us|   0.440 us|    0|    0|  loop pipeline stp|
+        |grp_shape_accel_Pipeline_VITIS_LOOP_70_8_fu_918   |shape_accel_Pipeline_VITIS_LOOP_70_8   |       15|       15|   0.165 us|   0.165 us|    0|    0|  loop pipeline stp|
+        +--------------------------------------------------+---------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_24_1  |     4140|     4140|       207|          -|          -|    20|        no|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     43|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        1|    4|    3862|   5001|    -|
+|Memory           |        0|    -|     144|     21|    0|
+|Multiplexer      |        -|    -|       0|   1042|    -|
+|Register         |        -|    -|     144|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        1|    4|    4150|   6107|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       ~0|    1|       3|     11|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------------------------------------------+---------------------------------------+---------+----+------+------+-----+
+    |                     Instance                     |                 Module                | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +--------------------------------------------------+---------------------------------------+---------+----+------+------+-----+
+    |CTRL_s_axi_U                                      |CTRL_s_axi                             |        1|   0|   298|   247|    0|
+    |grp_shape_accel_Pipeline_1_fu_754                 |shape_accel_Pipeline_1                 |        0|   0|     8|    55|    0|
+    |grp_shape_accel_Pipeline_2_fu_760                 |shape_accel_Pipeline_2                 |        0|   0|     7|    53|    0|
+    |grp_shape_accel_Pipeline_3_fu_766                 |shape_accel_Pipeline_3                 |        0|   0|     5|    49|    0|
+    |grp_shape_accel_Pipeline_4_fu_772                 |shape_accel_Pipeline_4                 |        0|   0|     5|    49|    0|
+    |grp_shape_accel_Pipeline_5_fu_778                 |shape_accel_Pipeline_5                 |        0|   0|     6|    53|    0|
+    |grp_shape_accel_Pipeline_7_fu_783                 |shape_accel_Pipeline_7                 |        0|   0|     8|    55|    0|
+    |grp_shape_accel_Pipeline_9_fu_788                 |shape_accel_Pipeline_9                 |        0|   0|     7|    53|    0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_26_2_fu_801   |shape_accel_Pipeline_VITIS_LOOP_26_2   |        0|   1|    67|   335|    0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_41_4_fu_810   |shape_accel_Pipeline_VITIS_LOOP_41_4   |        0|   0|   680|   823|    0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_56_6_fu_844   |shape_accel_Pipeline_VITIS_LOOP_56_6   |        0|   0|  1664|  1904|    0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_70_8_fu_918   |shape_accel_Pipeline_VITIS_LOOP_70_8   |        0|   0|   670|   746|    0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793  |shape_accel_Pipeline_VITIS_LOOP_82_10  |        0|   3|   437|   579|    0|
+    +--------------------------------------------------+---------------------------------------+---------+----+------+------+-----+
+    |Total                                             |                                       |        1|   4|  3862|  5001|    0|
+    +--------------------------------------------------+---------------------------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +------------+------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |   Memory   |         Module         | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +------------+------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |mem1_U      |mem1_RAM_AUTO_1R1W      |        0|  32|   8|    0|    32|   16|     1|          512|
+    |mem2_U      |mem2_RAM_AUTO_1R1W      |        0|  32|   6|    0|    24|   16|     1|          384|
+    |out_acc_U   |out_acc_RAM_AUTO_1R1W   |        0|  64|   3|    0|     5|   32|     1|          160|
+    |prev_bin_U  |prev_bin_RAM_AUTO_1R1W  |        0|  10|   1|    0|     6|   10|     1|           60|
+    |s0_U        |s0_RAM_AUTO_1R1W        |        0|   2|   1|    0|    12|    1|     1|           12|
+    |s1_U        |s1_RAM_AUTO_1R1W        |        0|   2|   1|    0|    32|    1|     1|           32|
+    |s2_U        |s2_RAM_AUTO_1R1W        |        0|   2|   1|    0|    24|    1|     1|           24|
+    +------------+------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |Total       |                        |        0| 144|  21|    0|   135|   77|     7|         1184|
+    +------------+------------------------+---------+----+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------------+----------+----+---+----+------------+------------+
+    |          Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------------+----------+----+---+----+------------+------------+
+    |add_ln24_fu_985_p2               |         +|   0|  0|  13|           5|           1|
+    |sub_ln30_fu_1014_p2              |         -|   0|  0|  13|          10|          10|
+    |icmp_ln24_fu_979_p2              |      icmp|   0|  0|  13|           5|           5|
+    |ap_block_state2_on_subcall_done  |        or|   0|  0|   2|           1|           1|
+    |ap_block_state4_on_subcall_done  |        or|   0|  0|   2|           1|           1|
+    +---------------------------------+----------+----+---+----+------------+------------+
+    |Total                            |          |   0|  0|  43|          22|          18|
+    +---------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------+-----+-----------+-----+-----------+
+    |        Name       | LUT | Input Size| Bits| Total Bits|
+    +-------------------+-----+-----------+-----+-----------+
+    |ap_NS_fsm          |  209|         48|    1|         48|
+    |mem1_address0      |   14|          3|    5|         15|
+    |mem1_ce0           |   14|          3|    1|          3|
+    |mem1_ce1           |    9|          2|    1|          2|
+    |mem1_d0            |   14|          3|   16|         48|
+    |mem1_we0           |   14|          3|    1|          3|
+    |mem2_address0      |   14|          3|    5|         15|
+    |mem2_ce0           |   14|          3|    1|          3|
+    |mem2_ce1           |    9|          2|    1|          2|
+    |mem2_d0            |   14|          3|   16|         48|
+    |mem2_we0           |   14|          3|    1|          3|
+    |out_acc_address0   |   20|          4|    3|         12|
+    |out_acc_ce0        |   20|          4|    1|          4|
+    |out_acc_ce1        |    9|          2|    1|          2|
+    |out_acc_d0         |   14|          3|   32|         96|
+    |out_acc_we0        |   14|          3|    1|          3|
+    |prev_bin_address0  |   14|          3|    3|          9|
+    |prev_bin_ce0       |   14|          3|    1|          3|
+    |prev_bin_d0        |   14|          3|   10|         30|
+    |prev_bin_we0       |   14|          3|    1|          3|
+    |s0_address0        |   14|          3|    4|         12|
+    |s0_address0_local  |   37|          7|    4|         28|
+    |s0_address1        |    9|          2|    4|          8|
+    |s0_address1_local  |   37|          7|    4|         28|
+    |s0_ce0             |   14|          3|    1|          3|
+    |s0_ce1             |    9|          2|    1|          2|
+    |s0_d0              |   14|          3|    1|          3|
+    |s0_we0             |   14|          3|    1|          3|
+    |s0_we1             |    9|          2|    1|          2|
+    |s1_address0        |   14|          3|    5|         15|
+    |s1_address0_local  |   81|         17|    5|         85|
+    |s1_address1_local  |   81|         17|    5|         85|
+    |s1_ce0             |   14|          3|    1|          3|
+    |s1_d0              |   14|          3|    1|          3|
+    |s1_we0             |   14|          3|    1|          3|
+    |s2_address0        |   14|          3|    5|         15|
+    |s2_address0_local  |   65|         12|    5|         60|
+    |s2_address1_local  |   65|         12|    5|         60|
+    |s2_ce0             |   14|          3|    1|          3|
+    |s2_d0              |   14|          3|    1|          3|
+    |s2_we0             |   14|          3|    1|          3|
+    |t_fu_222           |    9|          2|    5|         10|
+    +-------------------+-----+-----------+-----+-----------+
+    |Total              | 1042|        220|  164|        789|
+    +-------------------+-----+-----------+-----+-----------+
+
+    * Register: 
+    +---------------------------------------------------------------+----+----+-----+-----------+
+    |                              Name                             | FF | LUT| Bits| Const Bits|
+    +---------------------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                                      |  47|   0|   47|          0|
+    |grp_shape_accel_Pipeline_1_fu_754_ap_start_reg                 |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_2_fu_760_ap_start_reg                 |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_3_fu_766_ap_start_reg                 |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_4_fu_772_ap_start_reg                 |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_5_fu_778_ap_start_reg                 |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_7_fu_783_ap_start_reg                 |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_9_fu_788_ap_start_reg                 |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_26_2_fu_801_ap_start_reg   |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_41_4_fu_810_ap_start_reg   |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_56_6_fu_844_ap_start_reg   |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_70_8_fu_918_ap_start_reg   |   1|   0|    1|          0|
+    |grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793_ap_start_reg  |   1|   0|    1|          0|
+    |s0_load_10_reg_1432                                            |   1|   0|    1|          0|
+    |s0_load_11_reg_1437                                            |   1|   0|    1|          0|
+    |s0_load_1_reg_1387                                             |   1|   0|    1|          0|
+    |s0_load_2_reg_1392                                             |   1|   0|    1|          0|
+    |s0_load_3_reg_1397                                             |   1|   0|    1|          0|
+    |s0_load_4_reg_1402                                             |   1|   0|    1|          0|
+    |s0_load_5_reg_1407                                             |   1|   0|    1|          0|
+    |s0_load_6_reg_1412                                             |   1|   0|    1|          0|
+    |s0_load_7_reg_1417                                             |   1|   0|    1|          0|
+    |s0_load_8_reg_1422                                             |   1|   0|    1|          0|
+    |s0_load_9_reg_1427                                             |   1|   0|    1|          0|
+    |s0_load_reg_1382                                               |   1|   0|    1|          0|
+    |s1_load_10_reg_1492                                            |   1|   0|    1|          0|
+    |s1_load_11_reg_1497                                            |   1|   0|    1|          0|
+    |s1_load_12_reg_1502                                            |   1|   0|    1|          0|
+    |s1_load_13_reg_1507                                            |   1|   0|    1|          0|
+    |s1_load_14_reg_1512                                            |   1|   0|    1|          0|
+    |s1_load_15_reg_1517                                            |   1|   0|    1|          0|
+    |s1_load_16_reg_1522                                            |   1|   0|    1|          0|
+    |s1_load_17_reg_1527                                            |   1|   0|    1|          0|
+    |s1_load_18_reg_1532                                            |   1|   0|    1|          0|
+    |s1_load_19_reg_1537                                            |   1|   0|    1|          0|
+    |s1_load_1_reg_1447                                             |   1|   0|    1|          0|
+    |s1_load_20_reg_1542                                            |   1|   0|    1|          0|
+    |s1_load_21_reg_1547                                            |   1|   0|    1|          0|
+    |s1_load_22_reg_1552                                            |   1|   0|    1|          0|
+    |s1_load_23_reg_1557                                            |   1|   0|    1|          0|
+    |s1_load_24_reg_1562                                            |   1|   0|    1|          0|
+    |s1_load_25_reg_1567                                            |   1|   0|    1|          0|
+    |s1_load_26_reg_1572                                            |   1|   0|    1|          0|
+    |s1_load_27_reg_1577                                            |   1|   0|    1|          0|
+    |s1_load_28_reg_1582                                            |   1|   0|    1|          0|
+    |s1_load_29_reg_1587                                            |   1|   0|    1|          0|
+    |s1_load_2_reg_1452                                             |   1|   0|    1|          0|
+    |s1_load_30_reg_1592                                            |   1|   0|    1|          0|
+    |s1_load_31_reg_1597                                            |   1|   0|    1|          0|
+    |s1_load_3_reg_1457                                             |   1|   0|    1|          0|
+    |s1_load_4_reg_1462                                             |   1|   0|    1|          0|
+    |s1_load_5_reg_1467                                             |   1|   0|    1|          0|
+    |s1_load_6_reg_1472                                             |   1|   0|    1|          0|
+    |s1_load_7_reg_1477                                             |   1|   0|    1|          0|
+    |s1_load_8_reg_1482                                             |   1|   0|    1|          0|
+    |s1_load_9_reg_1487                                             |   1|   0|    1|          0|
+    |s1_load_reg_1442                                               |   1|   0|    1|          0|
+    |s2_load_10_reg_1652                                            |   1|   0|    1|          0|
+    |s2_load_11_reg_1657                                            |   1|   0|    1|          0|
+    |s2_load_12_reg_1662                                            |   1|   0|    1|          0|
+    |s2_load_13_reg_1667                                            |   1|   0|    1|          0|
+    |s2_load_14_reg_1672                                            |   1|   0|    1|          0|
+    |s2_load_15_reg_1677                                            |   1|   0|    1|          0|
+    |s2_load_16_reg_1682                                            |   1|   0|    1|          0|
+    |s2_load_17_reg_1687                                            |   1|   0|    1|          0|
+    |s2_load_18_reg_1692                                            |   1|   0|    1|          0|
+    |s2_load_19_reg_1697                                            |   1|   0|    1|          0|
+    |s2_load_1_reg_1607                                             |   1|   0|    1|          0|
+    |s2_load_20_reg_1702                                            |   1|   0|    1|          0|
+    |s2_load_21_reg_1707                                            |   1|   0|    1|          0|
+    |s2_load_2_reg_1612                                             |   1|   0|    1|          0|
+    |s2_load_3_reg_1617                                             |   1|   0|    1|          0|
+    |s2_load_4_reg_1622                                             |   1|   0|    1|          0|
+    |s2_load_5_reg_1627                                             |   1|   0|    1|          0|
+    |s2_load_6_reg_1632                                             |   1|   0|    1|          0|
+    |s2_load_7_reg_1637                                             |   1|   0|    1|          0|
+    |s2_load_8_reg_1642                                             |   1|   0|    1|          0|
+    |s2_load_9_reg_1647                                             |   1|   0|    1|          0|
+    |s2_load_reg_1602                                               |   1|   0|    1|          0|
+    |sub_ln30_reg_1377                                              |   9|   0|   10|          1|
+    |t_1_reg_1368                                                   |   5|   0|    5|          0|
+    |t_fu_222                                                       |   5|   0|    5|          0|
+    +---------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                          | 144|   0|  145|          1|
+    +---------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------+-----+-----+------------+--------------+--------------+
+|      RTL Ports     | Dir | Bits|  Protocol  | Source Object|    C Type    |
++--------------------+-----+-----+------------+--------------+--------------+
+|s_axi_CTRL_AWVALID  |   in|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_AWREADY  |  out|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_AWADDR   |   in|   11|       s_axi|          CTRL|         array|
+|s_axi_CTRL_WVALID   |   in|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_WREADY   |  out|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_WDATA    |   in|   32|       s_axi|          CTRL|         array|
+|s_axi_CTRL_WSTRB    |   in|    4|       s_axi|          CTRL|         array|
+|s_axi_CTRL_ARVALID  |   in|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_ARREADY  |  out|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_ARADDR   |   in|   11|       s_axi|          CTRL|         array|
+|s_axi_CTRL_RVALID   |  out|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_RREADY   |   in|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_RDATA    |  out|   32|       s_axi|          CTRL|         array|
+|s_axi_CTRL_RRESP    |  out|    2|       s_axi|          CTRL|         array|
+|s_axi_CTRL_BVALID   |  out|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_BREADY   |   in|    1|       s_axi|          CTRL|         array|
+|s_axi_CTRL_BRESP    |  out|    2|       s_axi|          CTRL|         array|
+|ap_clk              |   in|    1|  ap_ctrl_hs|   shape_accel|  return value|
+|ap_rst_n            |   in|    1|  ap_ctrl_hs|   shape_accel|  return value|
+|interrupt           |  out|    1|  ap_ctrl_hs|   shape_accel|  return value|
++--------------------+-----+-----+------------+--------------+--------------+
+

@@ -1,0 +1,25 @@
+#ifndef PREPROC_PARAMS_H
+#define PREPROC_PARAMS_H
+
+#define FIR_TAPS 15
+static const float FIR_B[15] = {
+    -0.00308948f, -0.00658113f, -0.00952983f, 0.00439041f, 0.05282248f, 0.13209826f, 0.20918775f, 0.24140307f, 0.20918775f, 0.13209826f, 0.05282248f, 0.00439041f, -0.00952983f, -0.00658113f, -0.00308948f
+};
+
+static const float IIR_B[3] = {
+    0.09131490f, 0.18262979f, 0.09131490f
+};
+
+static const float IIR_A[3] = {
+    1.00000000f, -0.98240578f, 0.34766540f
+};
+
+static const float NORM_MEAN[6] = {
+    0.01161864f, -0.00548875f, 0.05696825f, -0.89129257f, 0.41894576f, -0.40977529f
+};
+
+static const float NORM_STD[6] = {
+    0.13078867f, 0.10505918f, 0.09448776f, 12.65876484f, 19.63987732f, 8.48023129f
+};
+
+#endif

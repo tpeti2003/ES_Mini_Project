@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/hello_world_assignment/build",
+  "command": "/tools/2026.1/Vitis/gnu/aarch32/lin/gcc-arm-none-eabi/bin/arm-none-eabi-gcc -isystem /home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/export/SPI_IMU/sw/standalone_ps7_cortexa9_0/include -isystem /tools/2026.1/gnu/aarch32/lin/gcc-arm-none-eabi/x86_64-oesdk-linux/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include -isystem /tools/2026.1/gnu/aarch32/lin/gcc-arm-none-eabi/x86_64-oesdk-linux/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include-fixed -isystem /tools/2026.1/Vitis/gnu/aarch32/lin/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/export/SPI_IMU/sw/standalone_ps7_cortexa9_0/Xilinx.spec -I/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/export/SPI_IMU/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles/hello_world_assignment.elf.dir/main.c.obj -c /home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/hello_world_assignment/src/main.c",
+  "file": "/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/hello_world_assignment/src/main.c",
+  "output": "CMakeFiles/hello_world_assignment.elf.dir/main.c.obj"
+},
+{
+  "directory": "/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/hello_world_assignment/build",
+  "command": "/tools/2026.1/Vitis/gnu/aarch32/lin/gcc-arm-none-eabi/bin/arm-none-eabi-gcc -isystem /home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/export/SPI_IMU/sw/standalone_ps7_cortexa9_0/include -isystem /tools/2026.1/gnu/aarch32/lin/gcc-arm-none-eabi/x86_64-oesdk-linux/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include -isystem /tools/2026.1/gnu/aarch32/lin/gcc-arm-none-eabi/x86_64-oesdk-linux/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include-fixed -isystem /tools/2026.1/Vitis/gnu/aarch32/lin/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/export/SPI_IMU/sw/standalone_ps7_cortexa9_0/Xilinx.spec -I/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/SPI_IMU/export/SPI_IMU/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles/hello_world_assignment.elf.dir/platform.c.obj -c /home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/hello_world_assignment/src/platform.c",
+  "file": "/home/tpeti/V_ES_Mini_Project/PS_Vitis_UART/hello_world_assignment/src/platform.c",
+  "output": "CMakeFiles/hello_world_assignment.elf.dir/platform.c.obj"
+}
+]

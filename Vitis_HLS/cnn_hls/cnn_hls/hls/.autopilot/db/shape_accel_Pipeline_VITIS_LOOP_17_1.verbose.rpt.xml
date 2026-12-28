@@ -1,0 +1,275 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'shape_accel_Pipeline_VITIS_LOOP_17_1'" level="0">
+<item name = "Date">Thu Dec 17 20:09:53 2026
+</item>
+<item name = "Version">2026.1 (Build 6493734 on Jun 16 2026)</item>
+<item name = "Project">cnn_hls</item>
+<item name = "Solution">hls</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">11.00 ns, 6.039 ns, 2.97 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">602, 602, 6.622 us, 6.622 us, 0, 0, loop pipeline stp</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- VITIS_LOOP_17_1">600, 600, 7, 6, 1, 100, yes</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 150, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, -, -, -, -</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, 0, 155, -</column>
+<column name="Register">-, -, 115, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln17_1_fu_740_p2">+, 0, 0, 20, 15, 8</column>
+<column name="add_ln17_2_fu_707_p2">+, 0, 0, 14, 7, 1</column>
+<column name="add_ln17_fu_644_p2">+, 0, 0, 14, 7, 1</column>
+<column name="add_ln20_1_fu_792_p2">+, 0, 0, 13, 10, 2</column>
+<column name="add_ln20_2_fu_802_p2">+, 0, 0, 13, 10, 3</column>
+<column name="add_ln20_3_fu_812_p2">+, 0, 0, 13, 10, 3</column>
+<column name="add_ln20_fu_782_p2">+, 0, 0, 13, 10, 2</column>
+<column name="sub_ln20_fu_674_p2">-, 0, 0, 13, 10, 10</column>
+<column name="icmp_ln17_1_fu_713_p2">icmp, 0, 0, 14, 7, 3</column>
+<column name="icmp_ln17_fu_638_p2">icmp, 0, 0, 14, 7, 6</column>
+<column name="select_ln17_fu_719_p3">select, 0, 0, 7, 1, 1</column>
+<column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_NS_fsm">37, 7, 1, 7</column>
+<column name="ap_done_int">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter0">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter0_reg">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
+<column name="ap_sig_allocacmp_phi_urem_load">9, 2, 7, 14</column>
+<column name="ap_sig_allocacmp_t_1">9, 2, 7, 14</column>
+<column name="imu_in_address0_local">37, 7, 10, 70</column>
+<column name="phi_mul_fu_146">9, 2, 15, 30</column>
+<column name="phi_urem_fu_142">9, 2, 7, 14</column>
+<column name="t_fu_150">9, 2, 7, 14</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_CS_fsm">6, 0, 6, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter0_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="icmp_ln17_reg_843">1, 0, 1, 0</column>
+<column name="in_buf_20_addr_reg_918">5, 0, 5, 0</column>
+<column name="in_buf_21_addr_reg_923">5, 0, 5, 0</column>
+<column name="in_buf_22_addr_reg_928">5, 0, 5, 0</column>
+<column name="in_buf_23_addr_reg_933">5, 0, 5, 0</column>
+<column name="in_buf_24_addr_reg_938">5, 0, 5, 0</column>
+<column name="in_buf_25_addr_reg_943">5, 0, 5, 0</column>
+<column name="in_buf_26_addr_reg_948">5, 0, 5, 0</column>
+<column name="in_buf_27_addr_reg_953">5, 0, 5, 0</column>
+<column name="in_buf_28_addr_reg_958">5, 0, 5, 0</column>
+<column name="in_buf_29_addr_reg_963">5, 0, 5, 0</column>
+<column name="phi_mul_fu_146">15, 0, 15, 0</column>
+<column name="phi_urem_fu_142">7, 0, 7, 0</column>
+<column name="sub_ln20_reg_851">9, 0, 10, 1</column>
+<column name="t_fu_150">7, 0, 7, 0</column>
+<column name="tmp_29_reg_864">9, 0, 9, 0</column>
+<column name="trunc_ln17_reg_847">3, 0, 3, 0</column>
+<column name="zext_ln17_reg_869">5, 0, 64, 59</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, shape_accel_Pipeline_VITIS_LOOP_17_1, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, shape_accel_Pipeline_VITIS_LOOP_17_1, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, shape_accel_Pipeline_VITIS_LOOP_17_1, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, shape_accel_Pipeline_VITIS_LOOP_17_1, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, shape_accel_Pipeline_VITIS_LOOP_17_1, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, shape_accel_Pipeline_VITIS_LOOP_17_1, return value</column>
+<column name="in_buf_29_address0">out, 5, ap_memory, in_buf_29, array</column>
+<column name="in_buf_29_ce0">out, 1, ap_memory, in_buf_29, array</column>
+<column name="in_buf_29_we0">out, 1, ap_memory, in_buf_29, array</column>
+<column name="in_buf_29_d0">out, 8, ap_memory, in_buf_29, array</column>
+<column name="in_buf_28_address0">out, 5, ap_memory, in_buf_28, array</column>
+<column name="in_buf_28_ce0">out, 1, ap_memory, in_buf_28, array</column>
+<column name="in_buf_28_we0">out, 1, ap_memory, in_buf_28, array</column>
+<column name="in_buf_28_d0">out, 8, ap_memory, in_buf_28, array</column>
+<column name="in_buf_27_address0">out, 5, ap_memory, in_buf_27, array</column>
+<column name="in_buf_27_ce0">out, 1, ap_memory, in_buf_27, array</column>
+<column name="in_buf_27_we0">out, 1, ap_memory, in_buf_27, array</column>
+<column name="in_buf_27_d0">out, 8, ap_memory, in_buf_27, array</column>
+<column name="in_buf_26_address0">out, 5, ap_memory, in_buf_26, array</column>
+<column name="in_buf_26_ce0">out, 1, ap_memory, in_buf_26, array</column>
+<column name="in_buf_26_we0">out, 1, ap_memory, in_buf_26, array</column>
+<column name="in_buf_26_d0">out, 8, ap_memory, in_buf_26, array</column>
+<column name="in_buf_25_address0">out, 5, ap_memory, in_buf_25, array</column>
+<column name="in_buf_25_ce0">out, 1, ap_memory, in_buf_25, array</column>
+<column name="in_buf_25_we0">out, 1, ap_memory, in_buf_25, array</column>
+<column name="in_buf_25_d0">out, 8, ap_memory, in_buf_25, array</column>
+<column name="in_buf_24_address0">out, 5, ap_memory, in_buf_24, array</column>
+<column name="in_buf_24_ce0">out, 1, ap_memory, in_buf_24, array</column>
+<column name="in_buf_24_we0">out, 1, ap_memory, in_buf_24, array</column>
+<column name="in_buf_24_d0">out, 8, ap_memory, in_buf_24, array</column>
+<column name="in_buf_23_address0">out, 5, ap_memory, in_buf_23, array</column>
+<column name="in_buf_23_ce0">out, 1, ap_memory, in_buf_23, array</column>
+<column name="in_buf_23_we0">out, 1, ap_memory, in_buf_23, array</column>
+<column name="in_buf_23_d0">out, 8, ap_memory, in_buf_23, array</column>
+<column name="in_buf_22_address0">out, 5, ap_memory, in_buf_22, array</column>
+<column name="in_buf_22_ce0">out, 1, ap_memory, in_buf_22, array</column>
+<column name="in_buf_22_we0">out, 1, ap_memory, in_buf_22, array</column>
+<column name="in_buf_22_d0">out, 8, ap_memory, in_buf_22, array</column>
+<column name="in_buf_21_address0">out, 5, ap_memory, in_buf_21, array</column>
+<column name="in_buf_21_ce0">out, 1, ap_memory, in_buf_21, array</column>
+<column name="in_buf_21_we0">out, 1, ap_memory, in_buf_21, array</column>
+<column name="in_buf_21_d0">out, 8, ap_memory, in_buf_21, array</column>
+<column name="in_buf_20_address0">out, 5, ap_memory, in_buf_20, array</column>
+<column name="in_buf_20_ce0">out, 1, ap_memory, in_buf_20, array</column>
+<column name="in_buf_20_we0">out, 1, ap_memory, in_buf_20, array</column>
+<column name="in_buf_20_d0">out, 8, ap_memory, in_buf_20, array</column>
+<column name="in_buf_19_address0">out, 5, ap_memory, in_buf_19, array</column>
+<column name="in_buf_19_ce0">out, 1, ap_memory, in_buf_19, array</column>
+<column name="in_buf_19_we0">out, 1, ap_memory, in_buf_19, array</column>
+<column name="in_buf_19_d0">out, 8, ap_memory, in_buf_19, array</column>
+<column name="in_buf_18_address0">out, 5, ap_memory, in_buf_18, array</column>
+<column name="in_buf_18_ce0">out, 1, ap_memory, in_buf_18, array</column>
+<column name="in_buf_18_we0">out, 1, ap_memory, in_buf_18, array</column>
+<column name="in_buf_18_d0">out, 8, ap_memory, in_buf_18, array</column>
+<column name="in_buf_17_address0">out, 5, ap_memory, in_buf_17, array</column>
+<column name="in_buf_17_ce0">out, 1, ap_memory, in_buf_17, array</column>
+<column name="in_buf_17_we0">out, 1, ap_memory, in_buf_17, array</column>
+<column name="in_buf_17_d0">out, 8, ap_memory, in_buf_17, array</column>
+<column name="in_buf_16_address0">out, 5, ap_memory, in_buf_16, array</column>
+<column name="in_buf_16_ce0">out, 1, ap_memory, in_buf_16, array</column>
+<column name="in_buf_16_we0">out, 1, ap_memory, in_buf_16, array</column>
+<column name="in_buf_16_d0">out, 8, ap_memory, in_buf_16, array</column>
+<column name="in_buf_15_address0">out, 5, ap_memory, in_buf_15, array</column>
+<column name="in_buf_15_ce0">out, 1, ap_memory, in_buf_15, array</column>
+<column name="in_buf_15_we0">out, 1, ap_memory, in_buf_15, array</column>
+<column name="in_buf_15_d0">out, 8, ap_memory, in_buf_15, array</column>
+<column name="in_buf_14_address0">out, 5, ap_memory, in_buf_14, array</column>
+<column name="in_buf_14_ce0">out, 1, ap_memory, in_buf_14, array</column>
+<column name="in_buf_14_we0">out, 1, ap_memory, in_buf_14, array</column>
+<column name="in_buf_14_d0">out, 8, ap_memory, in_buf_14, array</column>
+<column name="in_buf_13_address0">out, 5, ap_memory, in_buf_13, array</column>
+<column name="in_buf_13_ce0">out, 1, ap_memory, in_buf_13, array</column>
+<column name="in_buf_13_we0">out, 1, ap_memory, in_buf_13, array</column>
+<column name="in_buf_13_d0">out, 8, ap_memory, in_buf_13, array</column>
+<column name="in_buf_12_address0">out, 5, ap_memory, in_buf_12, array</column>
+<column name="in_buf_12_ce0">out, 1, ap_memory, in_buf_12, array</column>
+<column name="in_buf_12_we0">out, 1, ap_memory, in_buf_12, array</column>
+<column name="in_buf_12_d0">out, 8, ap_memory, in_buf_12, array</column>
+<column name="in_buf_11_address0">out, 5, ap_memory, in_buf_11, array</column>
+<column name="in_buf_11_ce0">out, 1, ap_memory, in_buf_11, array</column>
+<column name="in_buf_11_we0">out, 1, ap_memory, in_buf_11, array</column>
+<column name="in_buf_11_d0">out, 8, ap_memory, in_buf_11, array</column>
+<column name="in_buf_10_address0">out, 5, ap_memory, in_buf_10, array</column>
+<column name="in_buf_10_ce0">out, 1, ap_memory, in_buf_10, array</column>
+<column name="in_buf_10_we0">out, 1, ap_memory, in_buf_10, array</column>
+<column name="in_buf_10_d0">out, 8, ap_memory, in_buf_10, array</column>
+<column name="in_buf_9_address0">out, 5, ap_memory, in_buf_9, array</column>
+<column name="in_buf_9_ce0">out, 1, ap_memory, in_buf_9, array</column>
+<column name="in_buf_9_we0">out, 1, ap_memory, in_buf_9, array</column>
+<column name="in_buf_9_d0">out, 8, ap_memory, in_buf_9, array</column>
+<column name="in_buf_8_address0">out, 5, ap_memory, in_buf_8, array</column>
+<column name="in_buf_8_ce0">out, 1, ap_memory, in_buf_8, array</column>
+<column name="in_buf_8_we0">out, 1, ap_memory, in_buf_8, array</column>
+<column name="in_buf_8_d0">out, 8, ap_memory, in_buf_8, array</column>
+<column name="in_buf_7_address0">out, 5, ap_memory, in_buf_7, array</column>
+<column name="in_buf_7_ce0">out, 1, ap_memory, in_buf_7, array</column>
+<column name="in_buf_7_we0">out, 1, ap_memory, in_buf_7, array</column>
+<column name="in_buf_7_d0">out, 8, ap_memory, in_buf_7, array</column>
+<column name="in_buf_6_address0">out, 5, ap_memory, in_buf_6, array</column>
+<column name="in_buf_6_ce0">out, 1, ap_memory, in_buf_6, array</column>
+<column name="in_buf_6_we0">out, 1, ap_memory, in_buf_6, array</column>
+<column name="in_buf_6_d0">out, 8, ap_memory, in_buf_6, array</column>
+<column name="in_buf_5_address0">out, 5, ap_memory, in_buf_5, array</column>
+<column name="in_buf_5_ce0">out, 1, ap_memory, in_buf_5, array</column>
+<column name="in_buf_5_we0">out, 1, ap_memory, in_buf_5, array</column>
+<column name="in_buf_5_d0">out, 8, ap_memory, in_buf_5, array</column>
+<column name="in_buf_4_address0">out, 5, ap_memory, in_buf_4, array</column>
+<column name="in_buf_4_ce0">out, 1, ap_memory, in_buf_4, array</column>
+<column name="in_buf_4_we0">out, 1, ap_memory, in_buf_4, array</column>
+<column name="in_buf_4_d0">out, 8, ap_memory, in_buf_4, array</column>
+<column name="in_buf_3_address0">out, 5, ap_memory, in_buf_3, array</column>
+<column name="in_buf_3_ce0">out, 1, ap_memory, in_buf_3, array</column>
+<column name="in_buf_3_we0">out, 1, ap_memory, in_buf_3, array</column>
+<column name="in_buf_3_d0">out, 8, ap_memory, in_buf_3, array</column>
+<column name="in_buf_2_address0">out, 5, ap_memory, in_buf_2, array</column>
+<column name="in_buf_2_ce0">out, 1, ap_memory, in_buf_2, array</column>
+<column name="in_buf_2_we0">out, 1, ap_memory, in_buf_2, array</column>
+<column name="in_buf_2_d0">out, 8, ap_memory, in_buf_2, array</column>
+<column name="in_buf_1_address0">out, 5, ap_memory, in_buf_1, array</column>
+<column name="in_buf_1_ce0">out, 1, ap_memory, in_buf_1, array</column>
+<column name="in_buf_1_we0">out, 1, ap_memory, in_buf_1, array</column>
+<column name="in_buf_1_d0">out, 8, ap_memory, in_buf_1, array</column>
+<column name="in_buf_address0">out, 5, ap_memory, in_buf, array</column>
+<column name="in_buf_ce0">out, 1, ap_memory, in_buf, array</column>
+<column name="in_buf_we0">out, 1, ap_memory, in_buf, array</column>
+<column name="in_buf_d0">out, 8, ap_memory, in_buf, array</column>
+<column name="imu_in_address0">out, 10, ap_memory, imu_in, array</column>
+<column name="imu_in_ce0">out, 1, ap_memory, imu_in, array</column>
+<column name="imu_in_q0">in, 8, ap_memory, imu_in, array</column>
+</table>
+</item>
+</section>
+</profile>

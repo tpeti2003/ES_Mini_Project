@@ -1,0 +1,83 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="directive:1:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=shape_accel" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:9:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:10:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=imu_in bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:11:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=scores bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:12:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=pred_class bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:27:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:42:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:57:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="snn_accel.cpp:71:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="shape_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="snn_accel.cpp:29:30" msg_body="Loop 'VITIS_LOOP_29_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_29_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="snn_accel.cpp:44:30" msg_body="Loop 'VITIS_LOOP_44_5' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_44_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="snn_accel.cpp:59:30" msg_body="Loop 'VITIS_LOOP_59_7' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_59_7"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="snn_accel.cpp:73:30" msg_body="Loop 'VITIS_LOOP_73_9' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_73_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="snn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_29_3' (snn_accel.cpp:29:30) in function 'shape_accel' completely with a factor of 5">
+        <args Factor="5" LoopLoc="snn_accel.cpp:29:30" LoopName="VITIS_LOOP_29_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="snn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_44_5' (snn_accel.cpp:44:30) in function 'shape_accel' completely with a factor of 12">
+        <args Factor="12" LoopLoc="snn_accel.cpp:44:30" LoopName="VITIS_LOOP_44_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="snn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_59_7' (snn_accel.cpp:59:30) in function 'shape_accel' completely with a factor of 32">
+        <args Factor="32" LoopLoc="snn_accel.cpp:59:30" LoopName="VITIS_LOOP_59_7"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="snn_accel.cpp:8:0" msg_body="Unrolling loop 'VITIS_LOOP_73_9' (snn_accel.cpp:73:30) in function 'shape_accel' completely with a factor of 24">
+        <args Factor="24" LoopLoc="snn_accel.cpp:73:30" LoopName="VITIS_LOOP_73_9"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="snn_accel.cpp:82:23" msg_body="pipeline   1 shape_accel config_compile -pipeline_loops 64VITIS_LOOP_82_10 snn_accel.cpp:82:23">
+        <args LoopLoc="snn_accel.cpp:82:23" LoopLoc-DebugLoc="File snn_accel.cpp Line 82 Column 23" LoopName="VITIS_LOOP_82_10" PragmaFunction="shape_accel" PragmaInferReason="config_compile -pipeline_loops 64" PragmaIsAuto="1" PragmaType="pipeline"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="snn_weights.h:5:0" msg_body="array_partition dim=1 type=cyclic factor=6 variable=SNN_FC1_W 1 shape_accel snn_weights.h:5:0 snn_accel.cpp:42:1SNN_FC1_W">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=6 variable=SNN_FC1_W" PragmaSrcLoc="snn_accel.cpp:42:1" PragmaSrcLoc-DebugLoc="File snn_accel.cpp Line 42 Column 1" PragmaType="array_partition" VarLoc="snn_weights.h:5:0" VarName="SNN_FC1_W"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="snn_accel.cpp:42:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=6 dim=1' for array 'SNN_FC1_W' due to pipeline pragma">
+        <args Dim="1" Factor="6" Mode="cyclic" Name="SNN_FC1_W" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="snn_weights.h:13:0" msg_body="array_partition dim=1 type=cyclic factor=16 variable=SNN_FC2_W 1 shape_accel snn_weights.h:13:0 snn_accel.cpp:57:1SNN_FC2_W">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=16 variable=SNN_FC2_W" PragmaSrcLoc="snn_accel.cpp:57:1" PragmaSrcLoc-DebugLoc="File snn_accel.cpp Line 57 Column 1" PragmaType="array_partition" VarLoc="snn_weights.h:13:0" VarName="SNN_FC2_W"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="snn_accel.cpp:57:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=16 dim=1' for array 'SNN_FC2_W' due to pipeline pragma">
+        <args Dim="1" Factor="16" Mode="cyclic" Name="SNN_FC2_W" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="snn_weights.h:21:0" msg_body="array_partition dim=1 type=cyclic factor=12 variable=SNN_OUT_W 1 shape_accel snn_weights.h:21:0 snn_accel.cpp:71:1SNN_OUT_W">
+        <args PragmaFunction="shape_accel" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=12 variable=SNN_OUT_W" PragmaSrcLoc="snn_accel.cpp:71:1" PragmaSrcLoc-DebugLoc="File snn_accel.cpp Line 71 Column 1" PragmaType="array_partition" VarLoc="snn_weights.h:21:0" VarName="SNN_OUT_W"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="snn_accel.cpp:71:1" msg_body="Inferring pragma 'array_partition type=cyclic factor=12 dim=1' for array 'SNN_OUT_W' due to pipeline pragma">
+        <args Dim="1" Factor="12" Mode="cyclic" Name="SNN_OUT_W" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="snn_weights.h:21:0" msg_body="Applying array_partition to '_ZL9SNN_OUT_W': Cyclic partitioning with factor 12 on dimension 1.">
+        <args Dim="1" Factor="12" Mode="Cyclic" UOName="_ZL9SNN_OUT_W"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="snn_weights.h:13:0" msg_body="Applying array_partition to '_ZL9SNN_FC2_W': Cyclic partitioning with factor 16 on dimension 1.">
+        <args Dim="1" Factor="16" Mode="Cyclic" UOName="_ZL9SNN_FC2_W"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="snn_weights.h:5:0" msg_body="Applying array_partition to '_ZL9SNN_FC1_W': Cyclic partitioning with factor 6 on dimension 1.">
+        <args Dim="1" Factor="6" Mode="Cyclic" UOName="_ZL9SNN_FC1_W"/>
+    </msg>
+</xilinx:hls_fe_msgs>

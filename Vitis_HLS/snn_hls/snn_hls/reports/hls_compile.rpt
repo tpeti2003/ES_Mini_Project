@@ -1,0 +1,402 @@
+
+
+================================================================
+== Synthesis Summary Report of 'shape_accel'
+================================================================
++ General Information: 
+    * Date:           Tue Dec 15 16:11:11 2026
+    * Version:        2026.1 (Build 6493734 on Jun 16 2026)
+    * Project:        snn_hls
+    * Solution:       hls
+    * Product family: zynq
+    * Target device:  xc7z020-clg400-1
+    
+
+* Performance & Resource Estimates: 
++------------------------------------------+------+---------------------+----------+---------+------+----------+---------+-----------+------+---------+---------+-----------+------------+-----+
+|                  Modules                 | Issue|                     | Iteration|         | Trip |          |       Latency       |      |         |         |           |            |     |
+|                  & Loops                 | Type |    Violation Type   |  Latency | Interval| Count| Pipelined| (cycles)|    (ns)   | Slack|  BRAM   |   DSP   |     FF    |     LUT    | URAM|
++------------------------------------------+------+---------------------+----------+---------+------+----------+---------+-----------+------+---------+---------+-----------+------------+-----+
+|+ shape_accel                             |     -|                    -|         -|     4197|     -|        no|     4196|  4.616e+04|  0.19|  1 (~0%)|   4 (1%)|  4150 (3%)|  6107 (11%)|    -|
+| + shape_accel_Pipeline_1                 |     -|                    -|         -|       34|     -|       yes|       34|    374.000|  2.29|        -|        -|    8 (~0%)|    55 (~0%)|    -|
+|  o Loop 1                                |     -|                    -|         1|        1|    32|       yes|       32|    352.000|  8.03|        -|        -|          -|           -|    -|
+| + shape_accel_Pipeline_2                 |     -|                    -|         -|       26|     -|       yes|       26|    286.000|  2.34|        -|        -|    7 (~0%)|    53 (~0%)|    -|
+|  o Loop 1                                |     -|                    -|         1|        1|    24|       yes|       24|    264.000|  8.03|        -|        -|          -|           -|    -|
+| + shape_accel_Pipeline_3                 |     -|                    -|         -|        7|     -|       yes|        7|     77.000|  2.47|        -|        -|    5 (~0%)|    49 (~0%)|    -|
+|  o Loop 1                                |     -|                    -|         1|        1|     5|       yes|        5|     55.000|  8.03|        -|        -|          -|           -|    -|
+| + shape_accel_Pipeline_4                 |     -|                    -|         -|        8|     -|       yes|        8|     88.000|  2.47|        -|        -|    5 (~0%)|    49 (~0%)|    -|
+|  o Loop 1                                |     -|                    -|         1|        1|     6|       yes|        6|     66.000|  8.03|        -|        -|          -|           -|    -|
+| + shape_accel_Pipeline_VITIS_LOOP_82_10  |     -|                    -|         -|       18|     -|       yes|       18|    198.000|  1.62|        -|   3 (1%)|  437 (~0%)|    579 (1%)|    -|
+|  o VITIS_LOOP_82_10                      |     -|                    -|        13|        1|     5|       yes|       16|    176.000|  8.03|        -|        -|          -|           -|    -|
+| o VITIS_LOOP_24_1                        |     -|                    -|       207|        -|    20|        no|     4140|  4.554e+04|  8.03|        -|        -|          -|           -|    -|
+|  + shape_accel_Pipeline_5                |     -|                    -|         -|       14|     -|       yes|       14|    154.000|  2.39|        -|        -|    6 (~0%)|    53 (~0%)|    -|
+|   o Loop 1                               |     -|                    -|         1|        1|    12|       yes|       12|    132.000|  8.03|        -|        -|          -|           -|    -|
+|  + shape_accel_Pipeline_7                |     -|                    -|         -|       34|     -|       yes|       34|    374.000|  2.29|        -|        -|    8 (~0%)|    55 (~0%)|    -|
+|   o Loop 1                               |     -|                    -|         1|        1|    32|       yes|       32|    352.000|  8.03|        -|        -|          -|           -|    -|
+|  + shape_accel_Pipeline_9                |     -|                    -|         -|       26|     -|       yes|       26|    286.000|  2.34|        -|        -|    7 (~0%)|    53 (~0%)|    -|
+|   o Loop 1                               |     -|                    -|         1|        1|    24|       yes|       24|    264.000|  8.03|        -|        -|          -|           -|    -|
+|  + shape_accel_Pipeline_VITIS_LOOP_26_2  |     -|                    -|         -|       35|     -|       yes|       35|    385.000|  0.99|        -|  1 (~0%)|   67 (~0%)|   335 (~0%)|    -|
+|   o VITIS_LOOP_26_2                      |    II|  Resource Limitation|         9|        5|     6|       yes|       33|    363.000|  8.03|        -|        -|          -|           -|    -|
+|  + shape_accel_Pipeline_VITIS_LOOP_41_4  |     -|                    -|         -|       40|     -|       yes|       40|    440.000|  0.19|        -|        -|  680 (~0%)|    823 (1%)|    -|
+|   o VITIS_LOOP_41_4                      |     -|                    -|         8|        1|    32|       yes|       38|    418.000|  8.03|        -|        -|          -|           -|    -|
+|  + shape_accel_Pipeline_VITIS_LOOP_56_6  |     -|                    -|         -|       40|     -|       yes|       40|    440.000|  0.19|        -|        -|  1664 (1%)|   1904 (3%)|    -|
+|   o VITIS_LOOP_56_6                      |     -|                    -|        16|        1|    24|       yes|       38|    418.000|  8.03|        -|        -|          -|           -|    -|
+|  + shape_accel_Pipeline_VITIS_LOOP_70_8  |     -|                    -|         -|       15|     -|       yes|       15|    165.000|  0.26|        -|        -|  670 (~0%)|    746 (1%)|    -|
+|   o VITIS_LOOP_70_8                      |     -|                    -|        10|        1|     5|       yes|       13|    143.000|  8.03|        -|        -|          -|           -|    -|
++------------------------------------------+------+---------------------+----------+---------+------+----------+---------+-----------+------+---------+---------+-----------+------------+-----+
+    II Violation Information: docs.amd.com/access/sources/dita/topic?Doc_Version=2026.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++------------+------------+---------------+--------+----------+-------------------+
+| Interface  | Data Width | Address Width | Offset | Register | Resource Estimate |
++------------+------------+---------------+--------+----------+-------------------+
+| s_axi_CTRL | 32         | 11            | 1024   | 0        | BRAM=1            |
++------------+------------+---------------+--------+----------+-------------------+
+
+* S_AXILITE Registers
++------------+-----------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface  | Register        | Offset | Width | Access | Description                      | Bit Fields                                                           |
++------------+-----------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_CTRL | CTRL            | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_CTRL | GIER            | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_CTRL | IP_IER          | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_CTRL | IP_ISR          | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_CTRL | pred_class      | 0x10   | 32    | R      | Data signal of pred_class        |                                                                      |
+| s_axi_CTRL | pred_class_ctrl | 0x14   | 32    | R      | Control signal of pred_class     | 0=pred_class_ap_vld                                                  |
++------------+-----------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++------------+-----------+---------------------+
+| Argument   | Direction | Datatype            |
++------------+-----------+---------------------+
+| imu_in     | in        | signed char const * |
+| scores     | out       | float*              |
+| pred_class | out       | int*                |
++------------+-----------+---------------------+
+
+* SW-to-HW Mapping
++------------+--------------+----------+-------------------------------------------+
+| Argument   | HW Interface | HW Type  | HW Info                                   |
++------------+--------------+----------+-------------------------------------------+
+| imu_in     | s_axi_CTRL   | memory   | name=imu_in offset=1024 range=1024        |
+| scores     | s_axi_CTRL   | memory   | name=scores offset=32 range=32            |
+| pred_class | s_axi_CTRL   | register | name=pred_class offset=0x10 range=32      |
+| pred_class | s_axi_CTRL   | register | name=pred_class_ctrl offset=0x14 range=32 |
++------------+--------------+----------+-------------------------------------------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++------------------------------------------+-----+--------+--------------+--------+-----------+---------+
+| Name                                     | DSP | Pragma | Variable     | Op     | Impl      | Latency |
++------------------------------------------+-----+--------+--------------+--------+-----------+---------+
+| + shape_accel                            | 4   |        |              |        |           |         |
+|   icmp_ln24_fu_979_p2                    |     |        | icmp_ln24    | seteq  | auto      | 0       |
+|   add_ln24_fu_985_p2                     |     |        | add_ln24     | add    | fabric    | 0       |
+|   sub_ln30_fu_1014_p2                    |     |        | sub_ln30     | sub    | fabric    | 0       |
+|  + shape_accel_Pipeline_1                | 0   |        |              |        |           |         |
+|    exitcond1501_fu_52_p2                 |     |        | exitcond1501 | seteq  | auto      | 0       |
+|    empty_27_fu_58_p2                     |     |        | empty_27     | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_2                | 0   |        |              |        |           |         |
+|    exitcond1492_fu_52_p2                 |     |        | exitcond1492 | seteq  | auto      | 0       |
+|    empty_26_fu_58_p2                     |     |        | empty_26     | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_3                | 0   |        |              |        |           |         |
+|    exitcond1483_fu_50_p2                 |     |        | exitcond1483 | seteq  | auto      | 0       |
+|    empty_25_fu_56_p2                     |     |        | empty_25     | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_4                | 0   |        |              |        |           |         |
+|    exitcond1474_fu_52_p2                 |     |        | exitcond1474 | seteq  | auto      | 0       |
+|    empty_24_fu_58_p2                     |     |        | empty_24     | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_5                | 0   |        |              |        |           |         |
+|    exitcond455_fu_52_p2                  |     |        | exitcond455  | seteq  | auto      | 0       |
+|    empty_23_fu_58_p2                     |     |        | empty_23     | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_7                | 0   |        |              |        |           |         |
+|    exitcond557_fu_52_p2                  |     |        | exitcond557  | seteq  | auto      | 0       |
+|    empty_22_fu_58_p2                     |     |        | empty_22     | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_9                | 0   |        |              |        |           |         |
+|    exitcond719_fu_52_p2                  |     |        | exitcond719  | seteq  | auto      | 0       |
+|    empty_21_fu_58_p2                     |     |        | empty_21     | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_VITIS_LOOP_82_10 | 3   |        |              |        |           |         |
+|    icmp_ln82_fu_121_p2                   |     |        | icmp_ln82    | seteq  | auto      | 0       |
+|    add_ln82_fu_127_p2                    |     |        | add_ln82     | add    | fabric    | 0       |
+|    sitofp_32ns_32_6_no_dsp_1_U122        |     |        | conv1        | sitofp | auto      | 5       |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U121    | 3   |        | mul          | fmul   | maxdsp    | 3       |
+|    icmp_ln85_fu_149_p2                   |     |        | icmp_ln85    | seteq  | auto      | 0       |
+|    icmp_ln85_1_fu_154_p2                 |     |        | icmp_ln85_1  | setgt  | auto      | 0       |
+|    or_ln85_fu_159_p2                     |     |        | or_ln85      | or     | auto      | 0       |
+|    best_cls_4_fu_168_p3                  |     |        | best_cls_4   | select | auto_sel  | 0       |
+|    best_acc_2_fu_176_p3                  |     |        | best_acc_2   | select | auto_sel  | 0       |
+|  + shape_accel_Pipeline_VITIS_LOOP_26_2  | 1   |        |              |        |           |         |
+|    icmp_ln26_fu_177_p2                   |     |        | icmp_ln26    | seteq  | auto      | 0       |
+|    add_ln26_fu_183_p2                    |     |        | add_ln26     | add    | fabric    | 0       |
+|    add_ln30_fu_193_p2                    |     |        | add_ln30     | add    | fabric    | 0       |
+|    add_ln30_1_fu_212_p2                  |     |        | add_ln30_1   | add    | fabric    | 0       |
+|    add_ln30_2_fu_222_p2                  |     |        | add_ln30_2   | add    | fabric    | 0       |
+|    add_ln30_3_fu_243_p2                  |     |        | add_ln30_3   | add    | fabric    | 0       |
+|    add_ln30_4_fu_253_p2                  |     |        | add_ln30_4   | add    | fabric    | 0       |
+|    add_ln30_5_fu_269_p2                  |     |        | add_ln30_5   | add    | fabric    | 0       |
+|    add_ln30_6_fu_278_p2                  |     |        | add_ln30_6   | add    | fabric    | 0       |
+|    add_ln30_7_fu_303_p2                  |     |        | add_ln30_7   | add    | fabric    | 0       |
+|    add_ln30_8_fu_263_p2                  |     |        | add_ln30_8   | add    | fabric    | 0       |
+|    add_ln30_9_fu_331_p2                  |     |        | add_ln30_9   | add    | fabric    | 0       |
+|    add_ln30_10_fu_341_p2                 |     |        | add_ln30_10  | add    | fabric    | 0       |
+|    am_addmul_10s_9s_8ns_20_4_1_U6        | 1   |        | sum5_1       | add    | dsp_slice | 3       |
+|    am_addmul_10s_9s_8ns_20_4_1_U6        | 1   |        | sext_ln32    | sext   | dsp_slice | 3       |
+|    am_addmul_10s_9s_8ns_20_4_1_U6        | 1   |        | mul_ln32     | mul    | dsp_slice | 3       |
+|    diff_fu_368_p2                        |     |        | diff         | sub    | fabric    | 0       |
+|    icmp_ln35_fu_374_p2                   |     |        | icmp_ln35    | setgt  | auto      | 0       |
+|    icmp_ln36_fu_381_p2                   |     |        | icmp_ln36    | setlt  | auto      | 0       |
+|  + shape_accel_Pipeline_VITIS_LOOP_41_4  | 0   |        |              |        |           |         |
+|    icmp_ln41_fu_376_p2                   |     |        | icmp_ln41    | seteq  | auto      | 0       |
+|    add_ln41_fu_382_p2                    |     |        | add_ln41     | add    | fabric    | 0       |
+|    v_132_fu_452_p2                       |     |        | v_132        | add    | fabric    | 0       |
+|    v_1_fu_457_p3                         |     |        | v_1          | select | auto_sel  | 0       |
+|    v_133_fu_466_p2                       |     |        | v_133        | add    | fabric    | 0       |
+|    v_5_fu_472_p3                         |     |        | v_5          | select | auto_sel  | 0       |
+|    v_134_fu_482_p2                       |     |        | v_134        | add    | fabric    | 0       |
+|    v_7_fu_488_p3                         |     |        | v_7          | select | auto_sel  | 0       |
+|    v_135_fu_496_p2                       |     |        | v_135        | add    | fabric    | 0       |
+|    v_9_fu_502_p3                         |     |        | v_9          | select | auto_sel  | 0       |
+|    v_136_fu_512_p2                       |     |        | v_136        | add    | fabric    | 0       |
+|    v_12_fu_518_p3                        |     |        | v_12         | select | auto_sel  | 0       |
+|    v_137_fu_545_p2                       |     |        | v_137        | add    | fabric    | 0       |
+|    v_14_fu_550_p3                        |     |        | v_14         | select | auto_sel  | 0       |
+|    v_138_fu_560_p2                       |     |        | v_138        | add    | fabric    | 0       |
+|    v_18_fu_566_p3                        |     |        | v_18         | select | auto_sel  | 0       |
+|    v_139_fu_577_p2                       |     |        | v_139        | add    | fabric    | 0       |
+|    v_20_fu_583_p3                        |     |        | v_20         | select | auto_sel  | 0       |
+|    v_140_fu_591_p2                       |     |        | v_140        | add    | fabric    | 0       |
+|    v_24_fu_597_p3                        |     |        | v_24         | select | auto_sel  | 0       |
+|    v_141_fu_607_p2                       |     |        | v_141        | add    | fabric    | 0       |
+|    v_26_fu_613_p3                        |     |        | v_26         | select | auto_sel  | 0       |
+|    v_142_fu_623_p2                       |     |        | v_142        | add    | fabric    | 0       |
+|    v_30_fu_628_p3                        |     |        | v_30         | select | auto_sel  | 0       |
+|    v_143_fu_637_p2                       |     |        | v_143        | add    | fabric    | 0       |
+|    v_32_fu_643_p3                        |     |        | v_32         | select | auto_sel  | 0       |
+|    icmp_ln47_fu_660_p2                   |     |        | icmp_ln47    | setgt  | auto      | 0       |
+|    v_144_fu_666_p2                       |     |        | v_144        | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_VITIS_LOOP_56_6  | 0   |        |              |        |           |         |
+|    icmp_ln56_fu_808_p2                   |     |        | icmp_ln56    | seteq  | auto      | 0       |
+|    add_ln56_fu_814_p2                    |     |        | add_ln56     | add    | fabric    | 0       |
+|    v_47_fu_879_p2                        |     |        | v_47         | add    | fabric    | 0       |
+|    v_10_fu_884_p3                        |     |        | v_10         | select | auto_sel  | 0       |
+|    v_53_fu_894_p2                        |     |        | v_53         | add    | fabric    | 0       |
+|    v_16_fu_900_p3                        |     |        | v_16         | select | auto_sel  | 0       |
+|    v_59_fu_908_p2                        |     |        | v_59         | add    | fabric    | 0       |
+|    v_22_fu_914_p3                        |     |        | v_22         | select | auto_sel  | 0       |
+|    v_65_fu_925_p2                        |     |        | v_65         | add    | fabric    | 0       |
+|    v_28_fu_931_p3                        |     |        | v_28         | select | auto_sel  | 0       |
+|    v_70_fu_941_p2                        |     |        | v_70         | add    | fabric    | 0       |
+|    v_34_fu_946_p3                        |     |        | v_34         | select | auto_sel  | 0       |
+|    v_74_fu_956_p2                        |     |        | v_74         | add    | fabric    | 0       |
+|    v_40_fu_962_p3                        |     |        | v_40         | select | auto_sel  | 0       |
+|    v_78_fu_973_p2                        |     |        | v_78         | add    | fabric    | 0       |
+|    v_44_fu_979_p3                        |     |        | v_44         | select | auto_sel  | 0       |
+|    v_82_fu_987_p2                        |     |        | v_82         | add    | fabric    | 0       |
+|    v_49_fu_993_p3                        |     |        | v_49         | select | auto_sel  | 0       |
+|    v_86_fu_1003_p2                       |     |        | v_86         | add    | fabric    | 0       |
+|    v_51_fu_1009_p3                       |     |        | v_51         | select | auto_sel  | 0       |
+|    v_90_fu_1019_p2                       |     |        | v_90         | add    | fabric    | 0       |
+|    v_54_fu_1024_p3                       |     |        | v_54         | select | auto_sel  | 0       |
+|    v_94_fu_1033_p2                       |     |        | v_94         | add    | fabric    | 0       |
+|    v_56_fu_1039_p3                       |     |        | v_56         | select | auto_sel  | 0       |
+|    v_99_fu_1049_p2                       |     |        | v_99         | add    | fabric    | 0       |
+|    v_58_fu_1055_p3                       |     |        | v_58         | select | auto_sel  | 0       |
+|    v_103_fu_1063_p2                      |     |        | v_103        | add    | fabric    | 0       |
+|    v_61_fu_1069_p3                       |     |        | v_61         | select | auto_sel  | 0       |
+|    v_107_fu_1079_p2                      |     |        | v_107        | add    | fabric    | 0       |
+|    v_63_fu_1085_p3                       |     |        | v_63         | select | auto_sel  | 0       |
+|    v_111_fu_1108_p2                      |     |        | v_111        | add    | fabric    | 0       |
+|    v_66_fu_1113_p3                       |     |        | v_66         | select | auto_sel  | 0       |
+|    v_114_fu_1122_p2                      |     |        | v_114        | add    | fabric    | 0       |
+|    v_68_fu_1128_p3                       |     |        | v_68         | select | auto_sel  | 0       |
+|    v_115_fu_1139_p2                      |     |        | v_115        | add    | fabric    | 0       |
+|    v_71_fu_1145_p3                       |     |        | v_71         | select | auto_sel  | 0       |
+|    v_116_fu_1153_p2                      |     |        | v_116        | add    | fabric    | 0       |
+|    v_73_fu_1159_p3                       |     |        | v_73         | select | auto_sel  | 0       |
+|    v_117_fu_1170_p2                      |     |        | v_117        | add    | fabric    | 0       |
+|    v_76_fu_1176_p3                       |     |        | v_76         | select | auto_sel  | 0       |
+|    v_118_fu_1186_p2                      |     |        | v_118        | add    | fabric    | 0       |
+|    v_79_fu_1191_p3                       |     |        | v_79         | select | auto_sel  | 0       |
+|    v_119_fu_1201_p2                      |     |        | v_119        | add    | fabric    | 0       |
+|    v_81_fu_1207_p3                       |     |        | v_81         | select | auto_sel  | 0       |
+|    v_120_fu_1218_p2                      |     |        | v_120        | add    | fabric    | 0       |
+|    v_84_fu_1224_p3                       |     |        | v_84         | select | auto_sel  | 0       |
+|    v_121_fu_1232_p2                      |     |        | v_121        | add    | fabric    | 0       |
+|    v_87_fu_1238_p3                       |     |        | v_87         | select | auto_sel  | 0       |
+|    v_122_fu_1248_p2                      |     |        | v_122        | add    | fabric    | 0       |
+|    v_89_fu_1254_p3                       |     |        | v_89         | select | auto_sel  | 0       |
+|    v_123_fu_1264_p2                      |     |        | v_123        | add    | fabric    | 0       |
+|    v_92_fu_1269_p3                       |     |        | v_92         | select | auto_sel  | 0       |
+|    v_124_fu_1278_p2                      |     |        | v_124        | add    | fabric    | 0       |
+|    v_95_fu_1284_p3                       |     |        | v_95         | select | auto_sel  | 0       |
+|    v_125_fu_1294_p2                      |     |        | v_125        | add    | fabric    | 0       |
+|    v_97_fu_1300_p3                       |     |        | v_97         | select | auto_sel  | 0       |
+|    v_126_fu_1308_p2                      |     |        | v_126        | add    | fabric    | 0       |
+|    v_100_fu_1314_p3                      |     |        | v_100        | select | auto_sel  | 0       |
+|    v_127_fu_1324_p2                      |     |        | v_127        | add    | fabric    | 0       |
+|    v_102_fu_1330_p3                      |     |        | v_102        | select | auto_sel  | 0       |
+|    v_128_fu_1340_p2                      |     |        | v_128        | add    | fabric    | 0       |
+|    v_105_fu_1345_p3                      |     |        | v_105        | select | auto_sel  | 0       |
+|    v_129_fu_1354_p2                      |     |        | v_129        | add    | fabric    | 0       |
+|    v_108_fu_1360_p3                      |     |        | v_108        | select | auto_sel  | 0       |
+|    v_130_fu_1370_p2                      |     |        | v_130        | add    | fabric    | 0       |
+|    v_110_fu_1376_p3                      |     |        | v_110        | select | auto_sel  | 0       |
+|    icmp_ln62_fu_1392_p2                  |     |        | icmp_ln62    | setgt  | auto      | 0       |
+|    v_131_fu_1398_p2                      |     |        | v_131        | add    | fabric    | 0       |
+|  + shape_accel_Pipeline_VITIS_LOOP_70_8  | 0   |        |              |        |           |         |
+|    icmp_ln70_fu_552_p2                   |     |        | icmp_ln70    | seteq  | auto      | 0       |
+|    add_ln70_fu_558_p2                    |     |        | add_ln70     | add    | fabric    | 0       |
+|    v_1_fu_594_p2                         |     |        | v_1          | add    | fabric    | 0       |
+|    v_2_fu_600_p3                         |     |        | v_2          | select | auto_sel  | 0       |
+|    v_3_fu_615_p2                         |     |        | v_3          | add    | fabric    | 0       |
+|    v_4_fu_621_p3                         |     |        | v_4          | select | auto_sel  | 0       |
+|    v_5_fu_633_p2                         |     |        | v_5          | add    | fabric    | 0       |
+|    v_6_fu_639_p3                         |     |        | v_6          | select | auto_sel  | 0       |
+|    v_7_fu_650_p2                         |     |        | v_7          | add    | fabric    | 0       |
+|    v_8_fu_656_p3                         |     |        | v_8          | select | auto_sel  | 0       |
+|    v_9_fu_667_p2                         |     |        | v_9          | add    | fabric    | 0       |
+|    v_10_fu_673_p3                        |     |        | v_10         | select | auto_sel  | 0       |
+|    v_11_fu_685_p2                        |     |        | v_11         | add    | fabric    | 0       |
+|    v_12_fu_691_p3                        |     |        | v_12         | select | auto_sel  | 0       |
+|    v_13_fu_701_p2                        |     |        | v_13         | add    | fabric    | 0       |
+|    v_14_fu_707_p3                        |     |        | v_14         | select | auto_sel  | 0       |
+|    v_15_fu_717_p2                        |     |        | v_15         | add    | fabric    | 0       |
+|    v_16_fu_723_p3                        |     |        | v_16         | select | auto_sel  | 0       |
+|    v_17_fu_733_p2                        |     |        | v_17         | add    | fabric    | 0       |
+|    v_18_fu_738_p3                        |     |        | v_18         | select | auto_sel  | 0       |
+|    v_19_fu_751_p2                        |     |        | v_19         | add    | fabric    | 0       |
+|    v_20_fu_757_p3                        |     |        | v_20         | select | auto_sel  | 0       |
+|    v_21_fu_767_p2                        |     |        | v_21         | add    | fabric    | 0       |
+|    v_22_fu_773_p3                        |     |        | v_22         | select | auto_sel  | 0       |
+|    v_23_fu_798_p2                        |     |        | v_23         | add    | fabric    | 0       |
+|    v_24_fu_803_p3                        |     |        | v_24         | select | auto_sel  | 0       |
+|    v_25_fu_813_p2                        |     |        | v_25         | add    | fabric    | 0       |
+|    v_26_fu_819_p3                        |     |        | v_26         | select | auto_sel  | 0       |
+|    v_27_fu_829_p2                        |     |        | v_27         | add    | fabric    | 0       |
+|    v_28_fu_834_p3                        |     |        | v_28         | select | auto_sel  | 0       |
+|    v_29_fu_844_p2                        |     |        | v_29         | add    | fabric    | 0       |
+|    v_30_fu_850_p3                        |     |        | v_30         | select | auto_sel  | 0       |
+|    v_31_fu_861_p2                        |     |        | v_31         | add    | fabric    | 0       |
+|    v_32_fu_867_p3                        |     |        | v_32         | select | auto_sel  | 0       |
+|    v_33_fu_877_p2                        |     |        | v_33         | add    | fabric    | 0       |
+|    v_34_fu_882_p3                        |     |        | v_34         | select | auto_sel  | 0       |
+|    v_35_fu_891_p2                        |     |        | v_35         | add    | fabric    | 0       |
+|    v_36_fu_897_p3                        |     |        | v_36         | select | auto_sel  | 0       |
+|    v_37_fu_907_p2                        |     |        | v_37         | add    | fabric    | 0       |
+|    v_38_fu_913_p3                        |     |        | v_38         | select | auto_sel  | 0       |
+|    v_39_fu_926_p2                        |     |        | v_39         | add    | fabric    | 0       |
+|    v_40_fu_932_p3                        |     |        | v_40         | select | auto_sel  | 0       |
+|    v_41_fu_942_p2                        |     |        | v_41         | add    | fabric    | 0       |
+|    v_42_fu_948_p3                        |     |        | v_42         | select | auto_sel  | 0       |
+|    v_43_fu_958_p2                        |     |        | v_43         | add    | fabric    | 0       |
+|    v_44_fu_963_p3                        |     |        | v_44         | select | auto_sel  | 0       |
+|    add_ln76_fu_973_p2                    |     |        | add_ln76     | add    | fabric    | 0       |
++------------------------------------------+-----+--------+--------------+--------+-----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++-----------------------------------------+---------------+-----------+------+------+--------+--------+-------------------+------+---------+------------------+
+| Name                                    | Usage         | Type      | BRAM | URAM | CE_REG | Pragma | Variable          | Impl | Latency | Bitwidth, Depth, |
+|                                         |               |           |      |      |        |        |                   |      |         | Banks            |
++-----------------------------------------+---------------+-----------+------+------+--------+--------+-------------------+------+---------+------------------+
+| + shape_accel                           |               |           | 1    | 0    |        |        |                   |      |         |                  |
+|   CTRL_s_axi_U                          | interface     | s_axilite | 1    |      |        |        |                   |      |         |                  |
+|   mem1_U                                | ram_s2p array |           |      |      | N      |        | mem1              | auto | 1       | 16, 32, 1        |
+|   mem2_U                                | ram_s2p array |           |      |      | N      |        | mem2              | auto | 1       | 16, 24, 1        |
+|   out_acc_U                             | ram_2p array  |           |      |      | N      |        | out_acc           | auto | 1       | 32, 5, 1         |
+|   prev_bin_U                            | ram_1p array  |           |      |      | N      |        | prev_bin          | auto | 1       | 10, 6, 1         |
+|   s0_U                                  | ram_t2p array |           |      |      | N      |        | s0                | auto | 1       | 1, 12, 1         |
+|   s1_U                                  | ram_2p array  |           |      |      | N      |        | s1                | auto | 1       | 1, 32, 1         |
+|   s2_U                                  | ram_2p array  |           |      |      | N      |        | s2                | auto | 1       | 1, 24, 1         |
+|  + shape_accel_Pipeline_VITIS_LOOP_41_4 |               |           | 0    | 0    |        |        |                   |      |         |                  |
+|    SNN_FC1_B_U                          | rom_1p        |           |      |      | N      |        | SNN_FC1_B         | auto | 1       | 7, 32, 1         |
+|    p_ZL9SNN_FC1_W_0_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC1_W_0  | auto | 1       | 7, 64, 1         |
+|    p_ZL9SNN_FC1_W_1_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC1_W_1  | auto | 1       | 8, 64, 1         |
+|    p_ZL9SNN_FC1_W_2_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC1_W_2  | auto | 1       | 7, 64, 1         |
+|    p_ZL9SNN_FC1_W_3_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC1_W_3  | auto | 1       | 7, 64, 1         |
+|    p_ZL9SNN_FC1_W_4_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC1_W_4  | auto | 1       | 8, 64, 1         |
+|    p_ZL9SNN_FC1_W_5_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC1_W_5  | auto | 1       | 6, 64, 1         |
+|  + shape_accel_Pipeline_VITIS_LOOP_56_6 |               |           | 0    | 0    |        |        |                   |      |         |                  |
+|    SNN_FC2_B_U                          | rom_1p        |           |      |      | N      |        | SNN_FC2_B         | auto | 1       | 6, 24, 1         |
+|    p_ZL9SNN_FC2_W_0_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_0  | auto | 1       | 8, 48, 1         |
+|    p_ZL9SNN_FC2_W_1_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_1  | auto | 1       | 7, 48, 1         |
+|    p_ZL9SNN_FC2_W_2_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_2  | auto | 1       | 6, 48, 1         |
+|    p_ZL9SNN_FC2_W_3_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_3  | auto | 1       | 7, 48, 1         |
+|    p_ZL9SNN_FC2_W_4_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_4  | auto | 1       | 8, 48, 1         |
+|    p_ZL9SNN_FC2_W_5_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_5  | auto | 1       | 8, 48, 1         |
+|    p_ZL9SNN_FC2_W_6_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_6  | auto | 1       | 8, 48, 1         |
+|    p_ZL9SNN_FC2_W_7_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_7  | auto | 1       | 7, 48, 1         |
+|    p_ZL9SNN_FC2_W_8_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_8  | auto | 1       | 7, 48, 1         |
+|    p_ZL9SNN_FC2_W_9_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_9  | auto | 1       | 6, 48, 1         |
+|    p_ZL9SNN_FC2_W_10_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_10 | auto | 1       | 6, 48, 1         |
+|    p_ZL9SNN_FC2_W_11_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_11 | auto | 1       | 7, 48, 1         |
+|    p_ZL9SNN_FC2_W_12_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_12 | auto | 1       | 8, 48, 1         |
+|    p_ZL9SNN_FC2_W_13_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_13 | auto | 1       | 6, 48, 1         |
+|    p_ZL9SNN_FC2_W_14_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_14 | auto | 1       | 6, 48, 1         |
+|    p_ZL9SNN_FC2_W_15_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_FC2_W_15 | auto | 1       | 7, 48, 1         |
+|  + shape_accel_Pipeline_VITIS_LOOP_70_8 |               |           | 0    | 0    |        |        |                   |      |         |                  |
+|    SNN_OUT_B_U                          | rom_1p        |           |      |      | N      |        | SNN_OUT_B         | auto | 1       | 6, 5, 1          |
+|    p_ZL9SNN_OUT_W_0_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_0  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_1_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_1  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_2_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_2  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_3_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_3  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_4_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_4  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_6_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_6  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_7_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_7  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_8_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_8  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_9_U                   | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_9  | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_10_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_10 | auto | 1       | 8, 10, 1         |
+|    p_ZL9SNN_OUT_W_11_U                  | rom_2p        |           |      |      | N      |        | p_ZL9SNN_OUT_W_11 | auto | 1       | 8, 10, 1         |
++-----------------------------------------+---------------+-----------+------+------+--------+--------+-------------------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Inferred Pragmas
++-----------------+------------------------------------------------+-------------------------------------------------------------------------------+-------------------------------+
+| Type            | Options                                        | Location                                                                      | Inferred From                 |
++-----------------+------------------------------------------------+-------------------------------------------------------------------------------+-------------------------------+
+| ARRAY_PARTITION | dim=1 type=cyclic factor=6 variable=SNN_FC1_W  | variable SNN_FC1_W in shape_accel (snn_weights.h:5)                           | pipeline snn_accel.cpp:42     |
+| ARRAY_PARTITION | dim=1 type=cyclic factor=16 variable=SNN_FC2_W | variable SNN_FC2_W in shape_accel (snn_weights.h:13)                          | pipeline snn_accel.cpp:57     |
+| ARRAY_PARTITION | dim=1 type=cyclic factor=12 variable=SNN_OUT_W | variable SNN_OUT_W in shape_accel (snn_weights.h:21)                          | pipeline snn_accel.cpp:71     |
+| PIPELINE        |                                                | loop VITIS_LOOP_82_10 (snn_accel.cpp:82:23) in shape_accel (snn_accel.cpp:82) | syn.compile.pipeline_loops=64 |
++-----------------+------------------------------------------------+-------------------------------------------------------------------------------+-------------------------------+
+
+* Valid Pragma Syntax
++-----------+---------------------------------------+-----------------------------------+
+| Type      | Options                               | Location                          |
++-----------+---------------------------------------+-----------------------------------+
+| INTERFACE | s_axilite port=return bundle=CTRL     | in shape_accel (snn_accel.cpp:9)  |
+| INTERFACE | s_axilite port=imu_in bundle=CTRL     | in shape_accel (snn_accel.cpp:10) |
+| INTERFACE | s_axilite port=scores bundle=CTRL     | in shape_accel (snn_accel.cpp:11) |
+| INTERFACE | s_axilite port=pred_class bundle=CTRL | in shape_accel (snn_accel.cpp:12) |
+| PIPELINE  | ii=1                                  | in shape_accel (snn_accel.cpp:27) |
+| PIPELINE  | ii=1                                  | in shape_accel (snn_accel.cpp:42) |
+| PIPELINE  | ii=1                                  | in shape_accel (snn_accel.cpp:57) |
+| PIPELINE  | ii=1                                  | in shape_accel (snn_accel.cpp:71) |
++-----------+---------------------------------------+-----------------------------------+
+
+

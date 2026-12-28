@@ -1,0 +1,4 @@
+domain_path: /home/tpeti/V_ES_Mini_Project/Vitis_Final_project/Final_Platform/zynq_fsbl/zynq_fsbl_bsp
+app_src_dir: /tools/2026.1/Vitis/data/embeddedsw/lib/sw_apps/zynq_fsbl
+template: zynq_fsbl
+lang: c

@@ -1,0 +1,157 @@
+<ENTRY>
+{
+ "thisFile": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/snn_hls.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Tue Dec 15 16:16:10 2026",
+ "timestampMillis": "1797347770557",
+ "buildStep": {
+  "cmdId": "990a1ad4-9ffd-4960-a585-3e3e735f785f",
+  "name": "vitis-run",
+  "logFile": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/logs/snn_hls.steps.log",
+  "commandLine": "/tools/2026.1/Vitis/bin/unwrapped/lnx64.o/vitis-run  --mode hls --package --config /home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/hls_config.cfg --work_dir snn_hls ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/hls_config.cfg",
+   "--work_dir",
+   "snn_hls"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Tue Dec 15 16:16:10 2026",
+ "timestampMillis": "1797347770557",
+ "status": {
+  "cmdId": "990a1ad4-9ffd-4960-a585-3e3e735f785f",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Tue Dec 15 16:16:13 2026",
+ "timestampMillis": "1797347773117",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "shape_accel",
+     "file": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_shape_accel.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_accel.cpp",
+     "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/shape_accel.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2026.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Tue Dec 15 16:16:13 2026",
+ "timestampMillis": "1797347773118",
+ "buildStep": {
+  "cmdId": "73e09fb4-c7ca-45ab-b1c2-acddd02a6318",
+  "name": "",
+  "logFile": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls/snn_hls/hls/hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/home/tpeti/V_ES_Mini_Project/Vitis_HLS/snn_hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Tue Dec 15 16:16:13 2026",
+ "timestampMillis": "1797347773118",
+ "status": {
+  "cmdId": "73e09fb4-c7ca-45ab-b1c2-acddd02a6318",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Tue Dec 15 16:16:21 2026",
+ "timestampMillis": "1797347781448",
+ "status": {
+  "cmdId": "73e09fb4-c7ca-45ab-b1c2-acddd02a6318",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Tue Dec 15 16:16:21 2026",
+ "timestampMillis": "1797347781512",
+ "status": {
+  "cmdId": "990a1ad4-9ffd-4960-a585-3e3e735f785f",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Tue Dec 15 16:16:21 2026",
+ "timestampMillis": "1797347781513",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Tue Dec 15 16:16:21 2026",
+ "timestampMillis": "1797347781513",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

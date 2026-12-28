@@ -1,0 +1,12 @@
+<pragmas>
+<pragma file="cnn_accel.cpp" line="87" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="cnn_accel.cpp" line="62" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="cnn_accel.cpp" line="50" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="cnn_accel.cpp" line="28" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="cnn_accel.cpp" line="18" pragmaType="pipeline" parentfunction="shape_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="cnn_accel.cpp" line="9" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="cnn_accel.cpp" line="10" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="imu_in" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="cnn_accel.cpp" line="11" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="scores" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="cnn_accel.cpp" line="12" pragmaType="interface" parentfunction="shape_accel" mode="s_axilite" port="pred_class" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="cnn_accel.cpp" line="16" pragmaType="array_partition" parentfunction="shape_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="in_buf"/>
+</pragmas>

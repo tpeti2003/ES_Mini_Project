@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="child_0_impl_1" LaunchPart="xc7z020clg400-1" LaunchConfig="config_snn" LaunchTime="1797348410">
+  <File Type="GREYBOX_PARTITION_UNMASK_MARKER_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_unmask_markers.rcdo"/>
+  <File Type="PARTITION_UNMASK_MARKER_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_unmask_markers.rnpi"/>
+  <File Type="PARTITION_UNMASK_MARKER_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_unmask_markers.rcdo"/>
+  <File Type="GREYBOX_PARTITION_MASK_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_mask.rnpi"/>
+  <File Type="PARTITION_MASK_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_mask.rnpi"/>
+  <File Type="GREYBOX_PARTITION_UNMASK_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_unmask.rnpi"/>
+  <File Type="PARTITION_UNMASK_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_unmask.rnpi"/>
+  <File Type="GREYBOX_PARTITION_UNMASK_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_unmask.rcdo"/>
+  <File Type="PARTITION_UNMASK_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_unmask.rcdo"/>
+  <File Type="GREYBOX_PARTITION_SHUTDOWN_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_shutdown.rnpi"/>
+  <File Type="PARTITION_SHUTDOWN_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_shutdown.rnpi"/>
+  <File Type="GREYBOX_PARTITION_MASK_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_mask.rcdo"/>
+  <File Type="PARTITION_MASK_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_mask.rcdo"/>
+  <File Type="GREYBOX_PARTITION_MARKER_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_markers.rnpi"/>
+  <File Type="PARTITION_MARKER_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_markers.rnpi"/>
+  <File Type="GREYBOX_PARTITION_MARKER_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_markers.rcdo"/>
+  <File Type="PARTITION_MARKER_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_markers.rcdo"/>
+  <File Type="GREYBOX_PARTITION_CLEAR_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_clear.rcdo"/>
+  <File Type="PARTITION_CLEAR_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial_clear.rcdo"/>
+  <File Type="GREYBOX_PARTITION_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial.rnpi"/>
+  <File Type="PARTITION_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial.rnpi"/>
+  <File Type="GREYBOX_PARTITION_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial.rcdo"/>
+  <File Type="PARTITION_RCDO-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial.rcdo"/>
+  <File Type="GREYBOX_PARTITION_LTX-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial.ltx"/>
+  <File Type="PARTITION_LTX-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial.ltx"/>
+  <File Type="GREYBOX_PARTITION_PDI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial.bif"/>
+  <File Type="PARTITION_BIF-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial.bif"/>
+  <File Type="BG-PARTITION-LTX" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0.ltx"/>
+  <File Type="BG-GREYBOX-PARTITION-CELL-XML" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial.xml"/>
+  <File Type="BG-PARTITION-CELL-XML" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial.xml"/>
+  <File Type="BG-GREYBOX-PARTITION-CELL-BIT" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial.bit"/>
+  <File Type="BG-PARTITION-CELL-BIT" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_partial.bit"/>
+  <File Type="ROUTE-PARTITION-CELL-DCP" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_routed.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="SPI_IMU_wrapper_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="SPI_IMU_wrapper_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="SPI_IMU_wrapper.vdi"/>
+  <File Type="BG-DRC" Name="SPI_IMU_wrapper.drc"/>
+  <File Type="BG-BGN" Name="SPI_IMU_wrapper.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="SPI_IMU_wrapper.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="SPI_IMU_wrapper.ltx"/>
+  <File Type="PL-LTX-FILE" Name="SPI_IMU_wrapper_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="SPI_IMU_wrapper_boot.ltx"/>
+  <File Type="LTX-FILE" Name="SPI_IMU_wrapper.ltx"/>
+  <File Type="PL-BIF-FILE" Name="SPI_IMU_wrapper_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="SPI_IMU_wrapper_boot.bif"/>
+  <File Type="BIF-FILE" Name="SPI_IMU_wrapper.bif"/>
+  <File Type="MMI-FILE" Name="SPI_IMU_wrapper.mmi"/>
+  <File Type="RBD_FILE" Name="SPI_IMU_wrapper.rbd"/>
+  <File Type="NPI_FILE" Name="SPI_IMU_wrapper.npi"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="SPI_IMU_wrapper_pld_unmask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="SPI_IMU_wrapper_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="SPI_IMU_wrapper_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="SPI_IMU_wrapper_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="SPI_IMU_wrapper_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="SPI_IMU_wrapper_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="SPI_IMU_wrapper_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="SPI_IMU_wrapper_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="SPI_IMU_wrapper_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="SPI_IMU_wrapper_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="SPI_IMU_wrapper_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="SPI_IMU_wrapper_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="SPI_IMU_wrapper_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="SPI_IMU_wrapper_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="SPI_IMU_wrapper_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="SPI_IMU_wrapper.rcdo"/>
+  <File Type="RNPI_FILE" Name="SPI_IMU_wrapper.rnpi"/>
+  <File Type="CFI_FILE" Name="SPI_IMU_wrapper.cfi"/>
+  <File Type="RCFI_FILE" Name="SPI_IMU_wrapper.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="SPI_IMU_wrapper_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="SPI_IMU_wrapper_boot.pdi"/>
+  <File Type="PDI-FILE" Name="SPI_IMU_wrapper.pdi"/>
+  <File Type="BITSTR-MMI" Name="SPI_IMU_wrapper.mmi"/>
+  <File Type="BITSTR-BMM" Name="SPI_IMU_wrapper_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="SPI_IMU_wrapper.nky"/>
+  <File Type="BITSTR-RBT" Name="SPI_IMU_wrapper.rbt"/>
+  <File Type="BITSTR-MSK" Name="SPI_IMU_wrapper.msk"/>
+  <File Type="BG-BIN" Name="SPI_IMU_wrapper.bin"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-XML" Name="SPI_IMU_wrapper.xml"/>
+  <File Type="BG-BIT" Name="SPI_IMU_wrapper.bit"/>
+  <File Type="NOC_SOLUTION_FILE" Name="SPI_IMU_wrapper.ncr"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="SPI_IMU_wrapper.nts"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="SPI_IMU_wrapper_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="SPI_IMU_wrapper_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="SPI_IMU_wrapper_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="SPI_IMU_wrapper_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="SPI_IMU_wrapper_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="SPI_IMU_wrapper_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="SPI_IMU_wrapper_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="SPI_IMU_wrapper_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="SPI_IMU_wrapper_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="SPI_IMU_wrapper_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="SPI_IMU_wrapper_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="SPI_IMU_wrapper_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="SPI_IMU_wrapper_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="SPI_IMU_wrapper_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="SPI_IMU_wrapper_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="SPI_IMU_wrapper_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="SPI_IMU_wrapper_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="SPI_IMU_wrapper_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="SPI_IMU_wrapper_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="SPI_IMU_wrapper_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="SPI_IMU_wrapper_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="SPI_IMU_wrapper_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="SPI_IMU_wrapper_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="SPI_IMU_wrapper_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="SPI_IMU_wrapper_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="SPI_IMU_wrapper_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="SPI_IMU_wrapper_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="SPI_IMU_wrapper_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="SPI_IMU_wrapper_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="SPI_IMU_wrapper_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="SPI_IMU_wrapper_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="SPI_IMU_wrapper_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="SPI_IMU_wrapper_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="SPI_IMU_wrapper_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="SPI_IMU_wrapper_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="SPI_IMU_wrapper_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="SPI_IMU_wrapper_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="SPI_IMU_wrapper_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="SPI_IMU_wrapper_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="SPI_IMU_wrapper_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="SPI_IMU_wrapper_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="SPI_IMU_wrapper_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="SPI_IMU_wrapper_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="SPI_IMU_wrapper_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="SPI_IMU_wrapper_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="SPI_IMU_wrapper_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="SPI_IMU_wrapper_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="SPI_IMU_wrapper_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="SPI_IMU_wrapper_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="SPI_IMU_wrapper_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="SPI_IMU_wrapper_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="SPI_IMU_wrapper_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="SPI_IMU_wrapper_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="SPI_IMU_wrapper.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="SPI_IMU_wrapper_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="SPI_IMU_wrapper_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="SPI_IMU_wrapper_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="SPI_IMU_wrapper_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="SPI_IMU_wrapper_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="SPI_IMU_wrapper_timing_summary_init.rpt"/>
+  <File Type="REPORTS-TCL" Name="SPI_IMU_wrapper_reports.tcl"/>
+  <File Type="GREYBOX_PARTITION_UNMASK_MARKER_RNPI-FILE" Name="SPI_IMU_i_rm_cnn_0_rm_snn_inst_0_greybox_partial_unmask_markers.rnpi"/>
+  <File Type="PA-TCL" Name="SPI_IMU_wrapper.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/1st Assignment/Addr_Counter.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Documents/SDU - DAS/1. semester/Embedded Systems/1st Assignment/Addr_Counter.vhd"/>
+        <Attr Name="ImportTime" Val="1788870633"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/1st Assignment/Addr_ctrl.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Documents/SDU - DAS/1. semester/Embedded Systems/1st Assignment/Addr_ctrl.vhd"/>
+        <Attr Name="ImportTime" Val="1788870634"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/1st Assignment/CTRL.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Documents/SDU - DAS/1. semester/Embedded Systems/1st Assignment/CTRL.vhd"/>
+        <Attr Name="ImportTime" Val="1788870634"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/1st Assignment/clk_divider.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Documents/SDU - DAS/1. semester/Embedded Systems/1st Assignment/clk_divider.vhd"/>
+        <Attr Name="ImportTime" Val="1788870634"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/BRAM_Writer.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/SPI_IMU/SPI_IMU.bd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/SPI_IMU/hdl/SPI_IMU_wrapper.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/1st Assignment/fsm_intr_fsm.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Documents/SDU - DAS/1. semester/Embedded Systems/1st Assignment/fsm_intr_fsm.vhd"/>
+        <Attr Name="ImportTime" Val="1788870634"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/rm_cnn/rm_cnn.bd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/rm_snn/rm_snn.bd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="SPI_IMU_wrapper"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/1st Assignment/PYNQ-Z2 v1.0.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Documents/SDU - DAS/1. semester/Embedded Systems/1st Assignment/PYNQ-Z2 v1.0.xdc"/>
+        <Attr Name="ImportTime" Val="1788267744"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/imports/1st Assignment/PYNQ-Z2 v1.0.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_axi_gpio_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_dfx_decoupler_0_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_CTRL_0_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="rm_snn_inst_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_Addr_Counter_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_clk_divider_0_2"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_Addr_ctrl_0_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_BRAM_Writer_0_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_rst_ps7_0_100M_2"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_axi_bram_ctrl_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="SPI_IMU_processing_system7_0_0"/>
+</GenRun>

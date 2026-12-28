@@ -1,0 +1,23 @@
+{
+  "0": {
+    "basicblocks": 206,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 92,
+    "file": "cnn_accel.cpp",
+    "fileloc": 4,
+    "instructions": 2430,
+    "loads": {
+      "G": 82,
+      "L": 297,
+      "T": 6
+    },
+    "memory_accesses": 451,
+    "name": "shape_accel",
+    "stores": {
+      "L": 80,
+      "T": 2
+    },
+    "total_instructions": 2430
+  }
+}

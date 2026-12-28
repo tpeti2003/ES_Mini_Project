@@ -1,0 +1,945 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite ENTERPRISE license has been detected. Your current license is active and will expire on 10-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 15 16:24:42 2026
+# Process ID         : 664799
+# Current directory  : /home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/rm_snn_inst_0_snn_shape_0_0_synth_1
+# Command line       : vivado -log rm_snn_inst_0_snn_shape_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source rm_snn_inst_0_snn_shape_0_0.tcl
+# Log file           : /home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/rm_snn_inst_0_snn_shape_0_0_synth_1/rm_snn_inst_0_snn_shape_0_0.vds
+# Journal file       : /home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/rm_snn_inst_0_snn_shape_0_0_synth_1/vivado.jou
+# Running On         : tpeti-Legion-5-15AHP11
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : AMD Ryzen 7 250 w/ Radeon 780M Graphics
+# CPU Frequency      : 4816.387 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 32372 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 40962 MB
+# Available Virtual  : 20458 MB
+#-----------------------------------------------------------
+source rm_snn_inst_0_snn_shape_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/cnn_shape_accel'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/snn_shape_accel'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/2026.1/data/ip'.
+Command: synth_design -top rm_snn_inst_0_snn_shape_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 664869
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2411.871 ; gain = 516.062 ; free physical = 2744 ; free virtual = 16858
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'rm_snn_inst_0_snn_shape_0_0' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/synth/rm_snn_inst_0_snn_shape_0_0.vhd:81]
+	Parameter C_S_AXI_CTRL_ADDR_WIDTH bound to: 11 - type: integer 
+	Parameter C_S_AXI_CTRL_DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:11' bound to instance 'U0' of component 'shape_accel' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/synth/rm_snn_inst_0_snn_shape_0_0.vhd:159]
+INFO: [Synth 8-638] synthesizing module 'shape_accel' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:39]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 32 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_mem1_RAM_AUTO_1R1W' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_mem1_RAM_AUTO_1R1W.vhd:11' bound to instance 'mem1_U' of component 'shape_accel_mem1_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1061]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_mem1_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_mem1_RAM_AUTO_1R1W.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_mem1_RAM_AUTO_1R1W' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_mem1_RAM_AUTO_1R1W.vhd:31]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 24 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_mem2_RAM_AUTO_1R1W' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_mem2_RAM_AUTO_1R1W.vhd:11' bound to instance 'mem2_U' of component 'shape_accel_mem2_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1077]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_mem2_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_mem2_RAM_AUTO_1R1W.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_mem2_RAM_AUTO_1R1W' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_mem2_RAM_AUTO_1R1W.vhd:31]
+	Parameter DataWidth bound to: 32 - type: integer 
+	Parameter AddressRange bound to: 5 - type: integer 
+	Parameter AddressWidth bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_out_acc_RAM_AUTO_1R1W' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_out_acc_RAM_AUTO_1R1W.vhd:11' bound to instance 'out_acc_U' of component 'shape_accel_out_acc_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1093]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_out_acc_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_out_acc_RAM_AUTO_1R1W.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_out_acc_RAM_AUTO_1R1W' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_out_acc_RAM_AUTO_1R1W.vhd:32]
+	Parameter DataWidth bound to: 10 - type: integer 
+	Parameter AddressRange bound to: 6 - type: integer 
+	Parameter AddressWidth bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_prev_bin_RAM_AUTO_1R1W' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_prev_bin_RAM_AUTO_1R1W.vhd:11' bound to instance 'prev_bin_U' of component 'shape_accel_prev_bin_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1110]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_prev_bin_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_prev_bin_RAM_AUTO_1R1W.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_prev_bin_RAM_AUTO_1R1W' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_prev_bin_RAM_AUTO_1R1W.vhd:29]
+	Parameter DataWidth bound to: 1 - type: integer 
+	Parameter AddressRange bound to: 12 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_s0_RAM_AUTO_1R1W' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s0_RAM_AUTO_1R1W.vhd:11' bound to instance 's0_U' of component 'shape_accel_s0_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1124]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_s0_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s0_RAM_AUTO_1R1W.vhd:34]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_s0_RAM_AUTO_1R1W' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s0_RAM_AUTO_1R1W.vhd:34]
+	Parameter DataWidth bound to: 1 - type: integer 
+	Parameter AddressRange bound to: 32 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_s1_RAM_AUTO_1R1W' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s1_RAM_AUTO_1R1W.vhd:11' bound to instance 's1_U' of component 'shape_accel_s1_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1143]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_s1_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s1_RAM_AUTO_1R1W.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_s1_RAM_AUTO_1R1W' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s1_RAM_AUTO_1R1W.vhd:32]
+	Parameter DataWidth bound to: 1 - type: integer 
+	Parameter AddressRange bound to: 24 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_s2_RAM_AUTO_1R1W' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s2_RAM_AUTO_1R1W.vhd:11' bound to instance 's2_U' of component 'shape_accel_s2_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1160]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_s2_RAM_AUTO_1R1W' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s2_RAM_AUTO_1R1W.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_s2_RAM_AUTO_1R1W' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_s2_RAM_AUTO_1R1W.vhd:32]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_1' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_1.vhd:11' bound to instance 'grp_shape_accel_Pipeline_1_fu_754' of component 'shape_accel_shape_accel_Pipeline_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1177]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_1.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_1.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:39]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_flow_control_loop_pipe_sequential_init' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:39]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_1' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_1.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_2' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_2.vhd:11' bound to instance 'grp_shape_accel_Pipeline_2_fu_760' of component 'shape_accel_shape_accel_Pipeline_2' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1190]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_2' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_2.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_2.vhd:89]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_2' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_2.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_3' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_3.vhd:11' bound to instance 'grp_shape_accel_Pipeline_3_fu_766' of component 'shape_accel_shape_accel_Pipeline_3' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1203]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_3' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_3.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_3.vhd:88]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_3' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_3.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_4' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_4.vhd:11' bound to instance 'grp_shape_accel_Pipeline_4_fu_772' of component 'shape_accel_shape_accel_Pipeline_4' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1216]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_4' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_4.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_4.vhd:89]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_4' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_4.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_5' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_5.vhd:11' bound to instance 'grp_shape_accel_Pipeline_5_fu_778' of component 'shape_accel_shape_accel_Pipeline_5' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1229]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_5' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_5.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_5.vhd:88]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_5' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_5.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_7' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_7.vhd:11' bound to instance 'grp_shape_accel_Pipeline_7_fu_783' of component 'shape_accel_shape_accel_Pipeline_7' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1242]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_7' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_7.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_7.vhd:88]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_7' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_7.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_9' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_9.vhd:11' bound to instance 'grp_shape_accel_Pipeline_9_fu_788' of component 'shape_accel_shape_accel_Pipeline_9' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1255]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_9' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_9.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_9.vhd:88]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_9' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_9.vhd:26]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10.vhd:11' bound to instance 'grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1268]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10.vhd:31]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 4 - type: integer 
+	Parameter din0_WIDTH bound to: 32 - type: integer 
+	Parameter din1_WIDTH bound to: 32 - type: integer 
+	Parameter dout_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1.vhd:9' bound to instance 'fmul_32ns_32ns_32_4_max_dsp_1_U121' of component 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10.vhd:192]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1.vhd:27]
+INFO: [Synth 8-3491] module 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip/synth/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.vhd:59' bound to instance 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip_u' of component 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1.vhd:59]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip/synth/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.vhd:72]
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_PART bound to: xc7z020clg400-1 - type: string 
+	Parameter C_HAS_ADD bound to: 0 - type: integer 
+	Parameter C_HAS_SUBTRACT bound to: 0 - type: integer 
+	Parameter C_HAS_MULTIPLY bound to: 1 - type: integer 
+	Parameter C_HAS_DIVIDE bound to: 0 - type: integer 
+	Parameter C_HAS_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_COMPARE bound to: 0 - type: integer 
+	Parameter C_HAS_FIX_TO_FLT bound to: 0 - type: integer 
+	Parameter C_HAS_FLT_TO_FIX bound to: 0 - type: integer 
+	Parameter C_HAS_FLT_TO_FLT bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_ABSOLUTE bound to: 0 - type: integer 
+	Parameter C_HAS_LOGARITHM bound to: 0 - type: integer 
+	Parameter C_HAS_EXPONENTIAL bound to: 0 - type: integer 
+	Parameter C_HAS_FMA bound to: 0 - type: integer 
+	Parameter C_HAS_FMS bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ADD bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_SUB bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_S bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 32 - type: integer 
+	Parameter C_A_FRACTION_WIDTH bound to: 24 - type: integer 
+	Parameter C_B_WIDTH bound to: 32 - type: integer 
+	Parameter C_B_FRACTION_WIDTH bound to: 24 - type: integer 
+	Parameter C_C_WIDTH bound to: 32 - type: integer 
+	Parameter C_C_FRACTION_WIDTH bound to: 24 - type: integer 
+	Parameter C_RESULT_WIDTH bound to: 32 - type: integer 
+	Parameter C_RESULT_FRACTION_WIDTH bound to: 24 - type: integer 
+	Parameter C_COMPARE_OPERATION bound to: 8 - type: integer 
+	Parameter C_LATENCY bound to: 2 - type: integer 
+	Parameter C_OPTIMIZATION bound to: 1 - type: integer 
+	Parameter C_MULT_USAGE bound to: 3 - type: integer 
+	Parameter C_BRAM_USAGE bound to: 0 - type: integer 
+	Parameter C_RATE bound to: 1 - type: integer 
+	Parameter C_ACCUM_INPUT_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_LSB bound to: -31 - type: integer 
+	Parameter C_HAS_UNDERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_INVALID_OP bound to: 0 - type: integer 
+	Parameter C_HAS_DIVIDE_BY_ZERO bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_INPUT_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACLKEN bound to: 1 - type: integer 
+	Parameter C_HAS_ARESETN bound to: 0 - type: integer 
+	Parameter C_THROTTLE_SCHEME bound to: 3 - type: integer 
+	Parameter C_HAS_A_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_A_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_B bound to: 1 - type: integer 
+	Parameter C_HAS_B_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_B_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_C bound to: 0 - type: integer 
+	Parameter C_HAS_C_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_C_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TLAST bound to: 0 - type: integer 
+	Parameter C_TLAST_RESOLUTION bound to: 0 - type: integer 
+	Parameter C_A_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_A_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_B_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_B_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_C_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_C_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_OPERATION_TDATA_WIDTH bound to: 8 - type: integer 
+	Parameter C_OPERATION_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_RESULT_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_RESULT_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_FIXED_DATA_UNSIGNED bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'floating_point_v7_1_22' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip/hdl/floating_point_v7_1_vh_rfs.vhd:93266' bound to instance 'U0' of component 'floating_point_v7_1_22' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip/synth/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.vhd:217]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip/synth/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip.vhd:72]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_fmul_32ns_32ns_32_4_max_dsp_1' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1.vhd:27]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 6 - type: integer 
+	Parameter din0_WIDTH bound to: 32 - type: integer 
+	Parameter dout_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_sitofp_32ns_32_6_no_dsp_1' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_sitofp_32ns_32_6_no_dsp_1.vhd:9' bound to instance 'sitofp_32ns_32_6_no_dsp_1_U122' of component 'shape_accel_sitofp_32ns_32_6_no_dsp_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10.vhd:207]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_sitofp_32ns_32_6_no_dsp_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_sitofp_32ns_32_6_no_dsp_1.vhd:25]
+INFO: [Synth 8-3491] module 'shape_accel_sitofp_32ns_32_6_no_dsp_1_ip' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip/synth/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.vhd:59' bound to instance 'shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u' of component 'shape_accel_sitofp_32ns_32_6_no_dsp_1_ip' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_sitofp_32ns_32_6_no_dsp_1.vhd:52]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_sitofp_32ns_32_6_no_dsp_1_ip' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip/synth/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.vhd:70]
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_PART bound to: xc7z020clg400-1 - type: string 
+	Parameter C_HAS_ADD bound to: 0 - type: integer 
+	Parameter C_HAS_SUBTRACT bound to: 0 - type: integer 
+	Parameter C_HAS_MULTIPLY bound to: 0 - type: integer 
+	Parameter C_HAS_DIVIDE bound to: 0 - type: integer 
+	Parameter C_HAS_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_COMPARE bound to: 0 - type: integer 
+	Parameter C_HAS_FIX_TO_FLT bound to: 1 - type: integer 
+	Parameter C_HAS_FLT_TO_FIX bound to: 0 - type: integer 
+	Parameter C_HAS_FLT_TO_FLT bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_ABSOLUTE bound to: 0 - type: integer 
+	Parameter C_HAS_LOGARITHM bound to: 0 - type: integer 
+	Parameter C_HAS_EXPONENTIAL bound to: 0 - type: integer 
+	Parameter C_HAS_FMA bound to: 0 - type: integer 
+	Parameter C_HAS_FMS bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ADD bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_SUB bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_S bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 32 - type: integer 
+	Parameter C_A_FRACTION_WIDTH bound to: 0 - type: integer 
+	Parameter C_B_WIDTH bound to: 32 - type: integer 
+	Parameter C_B_FRACTION_WIDTH bound to: 0 - type: integer 
+	Parameter C_C_WIDTH bound to: 32 - type: integer 
+	Parameter C_C_FRACTION_WIDTH bound to: 0 - type: integer 
+	Parameter C_RESULT_WIDTH bound to: 32 - type: integer 
+	Parameter C_RESULT_FRACTION_WIDTH bound to: 24 - type: integer 
+	Parameter C_COMPARE_OPERATION bound to: 8 - type: integer 
+	Parameter C_LATENCY bound to: 4 - type: integer 
+	Parameter C_OPTIMIZATION bound to: 1 - type: integer 
+	Parameter C_MULT_USAGE bound to: 0 - type: integer 
+	Parameter C_BRAM_USAGE bound to: 0 - type: integer 
+	Parameter C_RATE bound to: 1 - type: integer 
+	Parameter C_ACCUM_INPUT_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_LSB bound to: -31 - type: integer 
+	Parameter C_HAS_UNDERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_INVALID_OP bound to: 0 - type: integer 
+	Parameter C_HAS_DIVIDE_BY_ZERO bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_INPUT_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACLKEN bound to: 1 - type: integer 
+	Parameter C_HAS_ARESETN bound to: 0 - type: integer 
+	Parameter C_THROTTLE_SCHEME bound to: 3 - type: integer 
+	Parameter C_HAS_A_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_A_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_B bound to: 0 - type: integer 
+	Parameter C_HAS_B_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_B_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_C bound to: 0 - type: integer 
+	Parameter C_HAS_C_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_C_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TLAST bound to: 0 - type: integer 
+	Parameter C_TLAST_RESOLUTION bound to: 0 - type: integer 
+	Parameter C_A_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_A_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_B_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_B_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_C_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_C_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_OPERATION_TDATA_WIDTH bound to: 8 - type: integer 
+	Parameter C_OPERATION_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_RESULT_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_RESULT_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_FIXED_DATA_UNSIGNED bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'floating_point_v7_1_22' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip/hdl/floating_point_v7_1_vh_rfs.vhd:93266' bound to instance 'U0' of component 'floating_point_v7_1_22' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip/synth/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.vhd:211]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_sitofp_32ns_32_6_no_dsp_1_ip' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/hdl/ip/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip/synth/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip.vhd:70]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_sitofp_32ns_32_6_no_dsp_1' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_sitofp_32ns_32_6_no_dsp_1.vhd:25]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10.vhd:220]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_82_10.vhd:31]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2.vhd:11' bound to instance 'grp_shape_accel_Pipeline_VITIS_LOOP_26_2_fu_801' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1286]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2.vhd:39]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 4 - type: integer 
+	Parameter din0_WIDTH bound to: 10 - type: integer 
+	Parameter din1_WIDTH bound to: 9 - type: integer 
+	Parameter din2_WIDTH bound to: 8 - type: integer 
+	Parameter dout_WIDTH bound to: 20 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_am_addmul_10s_9s_8ns_20_4_1' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:59' bound to instance 'am_addmul_10s_9s_8ns_20_4_1_U6' of component 'shape_accel_am_addmul_10s_9s_8ns_20_4_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2.vhd:220]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_am_addmul_10s_9s_8ns_20_4_1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:77]
+INFO: [Synth 8-3491] module 'shape_accel_am_addmul_10s_9s_8ns_20_4_1_DSP48_0' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:10' bound to instance 'shape_accel_am_addmul_10s_9s_8ns_20_4_1_DSP48_0_U' of component 'shape_accel_am_addmul_10s_9s_8ns_20_4_1_DSP48_0' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:90]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_am_addmul_10s_9s_8ns_20_4_1_DSP48_0' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:22]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_am_addmul_10s_9s_8ns_20_4_1_DSP48_0' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:22]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_am_addmul_10s_9s_8ns_20_4_1' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:77]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2.vhd:237]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2.vhd:39]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:11' bound to instance 'grp_shape_accel_Pipeline_VITIS_LOOP_41_4_fu_810' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1312]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:45]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 32 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_SNN_FC1_B_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_SNN_FC1_B_ROM_AUTO_1R.vhd:10' bound to instance 'SNN_FC1_B_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_SNN_FC1_B_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:387]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_SNN_FC1_B_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_SNN_FC1_B_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_SNN_FC1_B_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_SNN_FC1_B_ROM_AUTO_1R.vhd:28]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_0_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_0_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC1_W_0_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_0_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:399]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_0_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_0_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_0_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_0_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_1_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_1_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC1_W_1_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_1_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:414]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_1_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_1_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_1_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_1_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_2_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_2_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC1_W_2_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_2_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:429]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_2_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_2_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_2_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_2_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_3_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_3_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC1_W_3_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_3_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:444]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_3_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_3_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_3_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_3_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_4_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_4_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC1_W_4_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_4_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:459]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_4_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_4_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_4_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_4_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_5_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_5_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC1_W_5_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_5_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:474]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_5_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_5_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_5_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4_p_ZL9SNN_FC1_W_5_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:489]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_41_4.vhd:45]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:11' bound to instance 'grp_shape_accel_Pipeline_VITIS_LOOP_56_6_fu_844' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1344]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:65]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 24 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_SNN_FC2_B_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_SNN_FC2_B_ROM_AUTO_1R.vhd:10' bound to instance 'SNN_FC2_B_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_SNN_FC2_B_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:792]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_SNN_FC2_B_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_SNN_FC2_B_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_SNN_FC2_B_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_SNN_FC2_B_ROM_AUTO_1R.vhd:28]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_0_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_0_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_0_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_0_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:804]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_0_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_0_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_0_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_0_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_1_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_1_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_1_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_1_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:819]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_1_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_1_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_1_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_1_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_2_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_2_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_2_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_2_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:834]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_2_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_2_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_2_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_2_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_3_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_3_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_3_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_3_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:849]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_3_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_3_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_3_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_3_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_4_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_4_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_4_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_4_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:864]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_4_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_4_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_4_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_4_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_5_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_5_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_5_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_5_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:879]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_5_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_5_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_5_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_5_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_6_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_6_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_6_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_6_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:894]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_6_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_6_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_6_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_6_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_7_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_7_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_7_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_7_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:909]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_7_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_7_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_7_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_7_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_8_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_8_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_8_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_8_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:924]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_8_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_8_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_8_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_8_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_9_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_9_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_9_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_9_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:939]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_9_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_9_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_9_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_9_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_10_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_10_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_10_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_10_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:954]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_10_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_10_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_10_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_10_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_11_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_11_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_11_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_11_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:969]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_11_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_11_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_11_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_11_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_12_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_12_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_12_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_12_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:984]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_12_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_12_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_12_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_12_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_13_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_13_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_13_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_13_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:999]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_13_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_13_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_13_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_13_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_14_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_14_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_14_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_14_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:1014]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_14_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_14_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_14_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_14_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 48 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_15_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_15_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_FC2_W_15_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_15_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:1029]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_15_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_15_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_15_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6_p_ZL9SNN_FC2_W_15_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:1044]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_56_6.vhd:65]
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:11' bound to instance 'grp_shape_accel_Pipeline_VITIS_LOOP_70_8_fu_918' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1396]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:51]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 5 - type: integer 
+	Parameter AddressWidth bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_SNN_OUT_B_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_SNN_OUT_B_ROM_AUTO_1R.vhd:10' bound to instance 'SNN_OUT_B_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_SNN_OUT_B_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:528]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_SNN_OUT_B_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_SNN_OUT_B_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_SNN_OUT_B_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_SNN_OUT_B_ROM_AUTO_1R.vhd:28]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_0_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_0_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_0_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_0_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:540]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_0_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_0_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_0_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_0_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_1_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_1_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_1_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_1_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:555]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_1_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_1_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_1_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_1_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_2_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_2_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_2_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_2_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:570]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_2_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_2_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_2_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_2_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_3_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_3_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_3_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_3_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:585]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_3_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_3_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_3_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_3_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_4_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_4_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_4_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_4_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:600]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_4_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_4_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_4_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_4_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_6_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_6_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_6_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_6_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:615]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_6_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_6_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_6_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_6_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_7_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_7_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_7_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_7_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:630]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_7_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_7_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_7_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_7_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_8_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_8_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_8_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_8_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:645]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_8_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_8_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_8_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_8_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_9_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_9_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_9_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_9_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:660]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_9_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_9_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_9_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_9_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_10_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_10_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_10_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_10_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:675]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_10_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_10_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_10_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_10_ROM_AUTO_1R.vhd:32]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 10 - type: integer 
+	Parameter AddressWidth bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_11_ROM_AUTO_1R' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_11_ROM_AUTO_1R.vhd:10' bound to instance 'p_ZL9SNN_OUT_W_11_U' of component 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_11_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:690]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_11_ROM_AUTO_1R' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_11_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_11_ROM_AUTO_1R' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8_p_ZL9SNN_OUT_W_11_ROM_AUTO_1R.vhd:32]
+INFO: [Synth 8-3491] module 'shape_accel_flow_control_loop_pipe_sequential_init' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'shape_accel_flow_control_loop_pipe_sequential_init' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:705]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_shape_accel_Pipeline_VITIS_LOOP_70_8.vhd:51]
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 11 - type: integer 
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_CTRL_s_axi' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:12' bound to instance 'CTRL_s_axi_U' of component 'shape_accel_CTRL_s_axi' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:1434]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_CTRL_s_axi' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:92]
+	Parameter MEM_STYLE bound to: auto - type: string 
+	Parameter MEM_TYPE bound to: S2P - type: string 
+	Parameter BYTE_WIDTH bound to: 8 - type: integer 
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter BYTES bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 5 - type: integer 
+	Parameter AWIDTH bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_CTRL_s_axi_ram' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:679' bound to instance 'int_scores' of component 'shape_accel_CTRL_s_axi_ram' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:203]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_CTRL_s_axi_ram' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:704]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_CTRL_s_axi_ram' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:704]
+	Parameter MEM_STYLE bound to: auto - type: string 
+	Parameter MEM_TYPE bound to: 2P - type: string 
+	Parameter BYTE_WIDTH bound to: 8 - type: integer 
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter BYTES bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 150 - type: integer 
+	Parameter AWIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'shape_accel_CTRL_s_axi_ram' declared at '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:679' bound to instance 'int_imu_in' of component 'shape_accel_CTRL_s_axi_ram' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:226]
+INFO: [Synth 8-638] synthesizing module 'shape_accel_CTRL_s_axi_ram__parameterized1' [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:704]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_CTRL_s_axi_ram__parameterized1' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:704]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel_CTRL_s_axi' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:92]
+INFO: [Synth 8-256] done synthesizing module 'shape_accel' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel.vhd:39]
+INFO: [Synth 8-256] done synthesizing module 'rm_snn_inst_0_snn_shape_0_0' (0#1) [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/synth/rm_snn_inst_0_snn_shape_0_0.vhd:81]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+WARNING: [Synth 8-3848] Net q0 in module/entity shape_accel_CTRL_s_axi_ram does not have driver. [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:694]
+INFO: [Synth 8-6014] Unused sequential element int_ap_done_reg was removed.  [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_CTRL_s_axi.vhd:430]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-7129] Port we0[3] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port we0[2] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port we0[1] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port we0[0] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[31] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[30] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[29] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[28] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[27] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[26] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[25] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[24] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[23] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[22] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[21] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[20] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[19] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[18] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[17] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[16] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[15] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[14] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[13] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[12] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[11] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[10] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[9] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[8] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[7] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[6] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[5] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[4] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[3] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[2] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[1] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port d0[0] in module shape_accel_CTRL_s_axi_ram__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[31] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[30] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[29] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[28] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[27] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[26] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[25] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[24] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[23] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[22] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[21] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[20] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[19] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[18] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[17] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[16] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[15] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[14] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[13] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[12] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[11] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[10] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[9] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[8] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[7] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[6] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[5] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[4] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[3] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[2] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[1] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port q0[0] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port we1[3] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port we1[2] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port we1[1] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port we1[0] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[31] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[30] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[29] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[28] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[27] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[26] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[25] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[24] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[23] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[22] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[21] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[20] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[19] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[18] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[17] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[16] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[15] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[14] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[13] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[12] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[11] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[10] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[9] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[8] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[7] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[6] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[5] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Synth 8-7129] Port d1[4] in module shape_accel_CTRL_s_axi_ram is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2611.379 ; gain = 715.570 ; free physical = 2299 ; free virtual = 16394
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2611.379 ; gain = 715.570 ; free physical = 2283 ; free virtual = 16356
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2611.379 ; gain = 715.570 ; free physical = 2283 ; free virtual = 16356
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2611.379 ; gain = 0.000 ; free physical = 2278 ; free virtual = 16363
+INFO: [Netlist 29-17] Analyzing 176 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/constraints/shape_accel_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ip/rm_snn_inst_0_snn_shape_0_0/constraints/shape_accel_ooc.xdc] for cell 'U0'
+Parsing XDC File [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/rm_snn_inst_0_snn_shape_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/rm_snn_inst_0_snn_shape_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2651.398 ; gain = 0.000 ; free physical = 2212 ; free virtual = 16287
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 16 instances were transformed.
+  FDE => FDRE: 16 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2651.434 ; gain = 0.000 ; free physical = 2212 ; free virtual = 16287
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2651.434 ; gain = 755.625 ; free physical = 2296 ; free virtual = 16371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2659.402 ; gain = 763.594 ; free physical = 2296 ; free virtual = 16371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2659.402 ; gain = 763.594 ; free physical = 2296 ; free virtual = 16371
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3936] Found unconnected internal register 'p_reg_reg' and it is trimmed from '48' to '20' bits. [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:47]
+INFO: [Synth 8-3936] Found unconnected internal register 'm_reg_reg' and it is trimmed from '43' to '20' bits. [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:44]
+INFO: [Synth 8-3936] Found unconnected internal register 'ad_reg_reg' and it is trimmed from '25' to '20' bits. [/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.gen/sources_1/bd/SPI_IMU/bd/rm_snn_inst_0/ipshared/bb0b/hdl/vhdl/shape_accel_am_addmul_10s_9s_8ns_20_4_1.vhd:40]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-802] inferred FSM for state register 'wstate_reg' in module 'shape_accel_CTRL_s_axi'
+INFO: [Synth 8-802] inferred FSM for state register 'rstate_reg' in module 'shape_accel_CTRL_s_axi'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-3971] The signal "shape_accel_s0_RAM_AUTO_1R1W:/ram_reg" was recognized as a true dual port RAM template.
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                              110
+*
+                  rdidle |                              010 |                              100
+                  rddata |                              100 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rstate_reg' using encoding 'one-hot' in module 'shape_accel_CTRL_s_axi'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                             0001 |                              011
+*
+                  wridle |                             0010 |                              000
+                  wrdata |                             0100 |                              001
+                  wrresp |                             1000 |                              010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'wstate_reg' using encoding 'one-hot' in module 'shape_accel_CTRL_s_axi'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2659.402 ; gain = 763.594 ; free physical = 2282 ; free virtual = 16359
+---------------------------------------------------------------------------------
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/fmul_32ns_32ns_32_4_max_dsp_1_U121/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip_u/U0/i_synth/DELAY_DIVIDE_BY_ZERO' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/fmul_32ns_32ns_32_4_max_dsp_1_U121/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip_u/U0/i_synth/DELAY_ACCUM_OVERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/fmul_32ns_32ns_32_4_max_dsp_1_U121/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip_u/U0/i_synth/DELAY_DIVIDE_BY_ZERO' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/fmul_32ns_32ns_32_4_max_dsp_1_U121/shape_accel_fmul_32ns_32ns_32_4_max_dsp_1_ip_u/U0/i_synth/DELAY_ACCUM_INPUT_OVERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXTRA_LSB_BIT_DEL' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXTRA_LSB_RND1_DEL'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXP_INC_DELAY' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXP_INC_RND1_DELAY'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXP_IN_DELAY.EXP_IN_DEL' (delay__parameterized31) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXP_RND2_DELAY.EXP_RND_DEL'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXP_IN_DELAY.EXP_OFF_OP_DEL' (delay__parameterized31) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/FIX_TO_FLT_OP.SPD.OP/ROUND/EXP_RND2_DELAY.EXP_OFF_RND_DEL'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_INVALID_OP' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_DIVIDE_BY_ZERO'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_INVALID_OP' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_OVERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_INVALID_OP' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_UNDERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_INVALID_OP' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_ACCUM_OVERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_INVALID_OP' (delay__parameterized1) to 'U0/grp_shape_accel_Pipeline_VITIS_LOOP_82_10_fu_793/sitofp_32ns_32_6_no_dsp_1_U122/shape_accel_sitofp_32ns_32_6_no_dsp_1_ip_u/U0/i_synth/DELAY_ACCUM_INPUT_OVERFLOW'
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3971] The signal "U0/s0_U/ram_reg" was recognized as a true dual port RAM template.
+INFO: [Synth 8-3332] Sequential element (FSM_onehot_rstate_reg[0]) is unused and will be removed from module shape_accel_CTRL_s_axi.
+INFO: [Synth 8-3332] Sequential element (FSM_onehot_wstate_reg[0]) is unused and will be removed from module shape_accel_CTRL_s_axi.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 2683.426 ; gain = 787.617 ; free physical = 2296 ; free virtual = 16376
+---------------------------------------------------------------------------------
+ Sort Area is  am_addmul_10s_9s_8ns_20_4_1_U6/shape_accel_am_addmul_10s_9s_8ns_20_4_1_DSP48_0_U/p_reg_reg_0 : 0 0 : 2841 2841 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2792.426 ; gain = 896.617 ; free physical = 2250 ; free virtual = 16330
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2808.441 ; gain = 912.633 ; free physical = 2238 ; free virtual = 16318
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance U0/s0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/s0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/CTRL_s_axi_U/int_imu_in/write_p1.mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/CTRL_s_axi_U/int_imu_in/write_p1.mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2840.473 ; gain = 944.664 ; free physical = 2211 ; free virtual = 16291
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3011.285 ; gain = 1115.477 ; free physical = 2061 ; free virtual = 16141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3011.285 ; gain = 1115.477 ; free physical = 2061 ; free virtual = 16141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3011.285 ; gain = 1115.477 ; free physical = 2061 ; free virtual = 16142
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3011.285 ; gain = 1115.477 ; free physical = 2061 ; free virtual = 16142
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3014.254 ; gain = 1118.445 ; free physical = 2061 ; free virtual = 16142
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3014.254 ; gain = 1118.445 ; free physical = 2061 ; free virtual = 16142
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------------------------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                                      | DSP Mapping      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------------------------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|shape_accel_shape_accel_Pipeline_VITIS_LOOP_26_2 | (((D+A')'*B')')' | 30     | 8      | -      | 25     | 20     | 1    | 1    | -    | 0    | 1     | 1    | 1    | 
+|dsp48e1_wrapper                                  | (A*B)'           | 24     | 16     | -      | -      | 41     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|dsp48e1_wrapper__parameterized0                  | PCIN>>17+(A*B)'  | 0      | 7      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|dsp48e1_wrapper__parameterized1                  | PCIN+A:B+C       | 22     | 0      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-------------------------------------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |   180|
+|2     |DSP48E1  |     4|
+|6     |LUT1     |    27|
+|7     |LUT2     |   436|
+|8     |LUT3     |   411|
+|9     |LUT4     |   197|
+|10    |LUT5     |   675|
+|11    |LUT6     |   594|
+|12    |MUXCY    |    89|
+|13    |MUXF7    |     4|
+|14    |RAM16X1D |    32|
+|15    |RAM16X1S |    10|
+|16    |RAM32M   |    11|
+|17    |RAM32X1D |     4|
+|18    |RAMB18E1 |     1|
+|19    |RAMB36E1 |     1|
+|20    |SRL16E   |    60|
+|21    |XORCY    |    64|
+|22    |FDE      |    16|
+|23    |FDRE     |  2289|
+|24    |FDSE     |    22|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3014.254 ; gain = 1118.445 ; free physical = 2061 ; free virtual = 16142
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 3014.254 ; gain = 1078.391 ; free physical = 2054 ; free virtual = 16134
+Synthesis Optimization Complete : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 3014.262 ; gain = 1118.445 ; free physical = 2054 ; free virtual = 16134
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3014.262 ; gain = 0.000 ; free physical = 2214 ; free virtual = 16294
+INFO: [Netlist 29-17] Analyzing 416 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3070.281 ; gain = 0.000 ; free physical = 2215 ; free virtual = 16295
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 96 instances were transformed.
+  (MUXCY,XORCY) => CARRY4: 23 instances
+  FDE => FDRE: 16 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
+  RAM16X1S => RAM32X1S (RAMS32): 10 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 11 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+
+Synth Design complete | Checksum: 23ec4e57
+INFO: [Common 17-83] Releasing license: Synthesis
+369 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:33 . Memory (MB): peak = 3070.316 ; gain = 1367.086 ; free physical = 2128 ; free virtual = 16209
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1928.744; main = 1928.744; forked = 229.105
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3723.332; main = 3070.285; forked = 1039.902
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3094.293 ; gain = 0.000 ; free physical = 2128 ; free virtual = 16209
+INFO: [Common 17-1381] The checkpoint '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/rm_snn_inst_0_snn_shape_0_0_synth_1/rm_snn_inst_0_snn_shape_0_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP rm_snn_inst_0_snn_shape_0_0, cache-ID = c3c946ecd837fc34
+INFO: [Coretcl 2-1174] Renamed 145 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3094.293 ; gain = 0.000 ; free physical = 2123 ; free virtual = 16209
+INFO: [Common 17-1381] The checkpoint '/home/tpeti/V_ES_Mini_Project/Vivado_PL_DFX/project_1/project_1.runs/rm_snn_inst_0_snn_shape_0_0_synth_1/rm_snn_inst_0_snn_shape_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file rm_snn_inst_0_snn_shape_0_0_utilization_synth.rpt -pb rm_snn_inst_0_snn_shape_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 16:25:21 2026...

@@ -1,0 +1,404 @@
+{
+    "name": "shape_accel",
+    "type": "function",
+    "pipelined": "yes",
+    "dataflowed": "no",
+    "original_ti": 4197,
+    "original_tl": 4196,
+    "calculated_ti": -1,
+    "calculated_tl": -1,
+    "assume_ti": -1,
+    "assume_tl": -1,
+    "CIs": [
+        {
+            "ID": 0,
+            "name": "shape_accel_Pipeline_1",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 34,
+            "original_tl": 34,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "Loop 1",
+                    "type": "loop",
+                    "trip_count": 32,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 32,
+                    "original_tl": 32,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 1,
+            "name": "shape_accel_Pipeline_2",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 26,
+            "original_tl": 26,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "Loop 1",
+                    "type": "loop",
+                    "trip_count": 24,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 24,
+                    "original_tl": 24,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 2,
+            "name": "shape_accel_Pipeline_3",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 7,
+            "original_tl": 7,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "Loop 1",
+                    "type": "loop",
+                    "trip_count": 5,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 5,
+                    "original_tl": 5,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 3,
+            "name": "shape_accel_Pipeline_4",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 8,
+            "original_tl": 8,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "Loop 1",
+                    "type": "loop",
+                    "trip_count": 6,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 6,
+                    "original_tl": 6,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 4,
+            "name": "shape_accel_Pipeline_VITIS_LOOP_82_10",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 18,
+            "original_tl": 18,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "VITIS_LOOP_82_10",
+                    "type": "loop",
+                    "trip_count": 5,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 5,
+                    "original_tl": 17,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        }
+    ],
+    "loops": [
+        {
+            "name": "VITIS_LOOP_24_1",
+            "type": "loop",
+            "trip_count": 20,
+            "pipelined": "no",
+            "dataflowed": "no",
+            "original_ti": 4140,
+            "original_tl": 4140,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [
+                {
+                    "ID": 5,
+                    "name": "shape_accel_Pipeline_5",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 14,
+                    "original_tl": 14,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "Loop 1",
+                            "type": "loop",
+                            "trip_count": 12,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 12,
+                            "original_tl": 12,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 7,
+                    "name": "shape_accel_Pipeline_7",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 34,
+                    "original_tl": 34,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "Loop 1",
+                            "type": "loop",
+                            "trip_count": 32,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 32,
+                            "original_tl": 32,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 9,
+                    "name": "shape_accel_Pipeline_9",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 26,
+                    "original_tl": 26,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "Loop 1",
+                            "type": "loop",
+                            "trip_count": 24,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 24,
+                            "original_tl": 24,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 6,
+                    "name": "shape_accel_Pipeline_VITIS_LOOP_26_2",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 35,
+                    "original_tl": 35,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "VITIS_LOOP_26_2",
+                            "type": "loop",
+                            "trip_count": 6,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 30,
+                            "original_tl": 34,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 8,
+                    "name": "shape_accel_Pipeline_VITIS_LOOP_41_4",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 40,
+                    "original_tl": 40,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "VITIS_LOOP_41_4",
+                            "type": "loop",
+                            "trip_count": 32,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 32,
+                            "original_tl": 39,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 10,
+                    "name": "shape_accel_Pipeline_VITIS_LOOP_56_6",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 40,
+                    "original_tl": 40,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "VITIS_LOOP_56_6",
+                            "type": "loop",
+                            "trip_count": 24,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 24,
+                            "original_tl": 39,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 11,
+                    "name": "shape_accel_Pipeline_VITIS_LOOP_70_8",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 15,
+                    "original_tl": 15,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "VITIS_LOOP_70_8",
+                            "type": "loop",
+                            "trip_count": 5,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 5,
+                            "original_tl": 14,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                }
+            ],
+            "loops": []
+        }
+    ]
+}
